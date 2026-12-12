@@ -15,15 +15,18 @@
 Arduino 기반 실내 공기질 측정과 PC 기록 프로젝트입니다.
 
 <!-- project-levels:start -->
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 읽는 수준 선택
 
 | 수준 | 이 안내에서 읽을 내용 |
-| --- | --- |
-| [LEVEL 1 - Beginner](docs/읽기안내/레벨1.md) | 낯선 용어를 풀어 쓰며 실제 동작·예시·오해하기 쉬운 범위를 읽습니다. |
-| [LEVEL 2 - Explorer](docs/읽기안내/레벨2.md) | 입력·처리·출력과 기능 사이의 연결, 차수 변화를 따라갑니다. |
-| [LEVEL 3 - Practitioner](docs/읽기안내/레벨3.md) | 준비 조건·사용 순서·설정·결과 및 실패 확인 방법을 읽습니다. |
-| [LEVEL 4 - Advanced](docs/읽기안내/레벨4.md) | 모듈 설계·상태 전이·검증 경계와 구현 선택을 검토합니다. |
-| [LEVEL 5 - Expert](docs/읽기안내/레벨5.md) | 실제 코드·프로토콜·설정값·전체 비교와 측정 근거를 대조합니다. |
+| :--- | :--- |
+| **[LEVEL 1 - Beginner](docs/읽기안내/레벨1.md)** | 낯선 용어를 풀어 쓰며 실제 동작·예시·오해하기 쉬운 범위를 읽습니다. |
+| **[LEVEL 2 - Explorer](docs/읽기안내/레벨2.md)** | 입력·처리·출력과 기능 사이의 연결, 차수 변화를 따라갑니다. |
+| **[LEVEL 3 - Practitioner](docs/읽기안내/레벨3.md)** | 준비 조건·사용 순서·설정·결과 및 실패 확인 방법을 읽습니다. |
+| **[LEVEL 4 - Advanced](docs/읽기안내/레벨4.md)** | 모듈 설계·상태 전이·검증 경계와 구현 선택을 검토합니다. |
+| **[LEVEL 5 - Expert](docs/읽기안내/레벨5.md)** | 실제 코드·프로토콜·설정값·전체 비교와 측정 근거를 대조합니다. |
 
 모든 안내는 같은 프로젝트와 전체 차수를 다룹니다. 기존 상세 본문은 아래에 계속 보존합니다.
 <!-- project-levels:end -->
@@ -43,6 +46,9 @@ Arduino 기반 실내 공기질 측정과 PC 기록 프로젝트입니다.
 <a name="implementation-details"></a>
 
 <a name="-센서-프레임에서-csv-한-행까지"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 센서 프레임에서 CSV 한 행까지
 
 Arduino는 DHT11과 AM1008W-K를 읽어 LCD·RGB LED·시리얼로 출력하고, PC의 `pc_csv_logger.py`는 수신 시각을 붙여 저장합니다.
@@ -57,9 +63,9 @@ LCD 0x27·16×2와 같은 I²C 버스를 사용하고 DHT는 2번 핀, RGB는 9/
 
 읽기에 성공한 센서 중 가장 높은 등급을 LED에 표시하며 전부 실패하면 끕니다.
 
-- 수신 검사: PC `parse_line`은 쉼표 7 필드·숫자/빈칸·최소 한 개 값이라는 조건을 적용합니다. 헤더·깨진 열 수·모두 빈 행은 저장하지 않고 일부 실패는 빈 칸으로 남깁니다.
-- 연결과 저장: 기본 COM4·9600 baud·2초 timeout으로 열고 2초 대기와 버퍼 초기화 뒤 기록합니다. UTF-8 추가 모드에서 빈 파일일 때만 헤더를 만들고 매 행 flush합니다.
-- 종료와 제약: Ctrl +C 뒤 finally에서 포트를 닫으며 자동 포트 재연결은 구현되어 있지 않습니다.
+- **수신 검사**: PC `parse_line`은 쉼표 7 필드·숫자/빈칸·최소 한 개 값이라는 조건을 적용합니다. 헤더·깨진 열 수·모두 빈 행은 저장하지 않고 일부 실패는 빈 칸으로 남깁니다.
+- **연결과 저장**: 기본 COM4·9600 baud·2초 timeout으로 열고 2초 대기와 버퍼 초기화 뒤 기록합니다. UTF-8 추가 모드에서 빈 파일일 때만 헤더를 만들고 매 행 flush합니다.
+- **종료와 제약**: Ctrl +C 뒤 finally에서 포트를 닫으며 자동 포트 재연결은 구현되어 있지 않습니다.
 
 준비할 때 센서 배선·보드·DHT/LCD 라이브러리·pyserial·실제 PORT를 확인하고 시리얼 모니터와 PC 수집기가 같은 포트를 동시에 점유하지 않게합니다.
 
@@ -72,6 +78,8 @@ PC 시각은 센서 자체 시각이 아니며, 저장된 예시 CSV를 새 공�
 [각 차수의 코드·조건·관측·전체 비교](docs/REVISION_INDEX.md)
 
 
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## DMF 적용 자료
 
 기존 센서 측정·CSV 기록을 보존하면서 [DMF](https://github.com/leecursion/DMF)의 데이터 관리 개념을 적용한 별도 실습 자료입니다.
@@ -81,30 +89,41 @@ PC 시각은 센서 자체 시각이 아니며, 저장된 예시 CSV를 새 공�
 센서 장치의 새 측정이나 공식 DMF 배포를 뜻하지 않습니다. 적용 보고서는 [HTML](DMF%20적용/1차/실행결과/DMF_적용보고서.html) · [PDF](DMF%20적용/1차/실행결과/DMF_적용보고서.pdf) · [Markdown](DMF%20적용/1차/실행결과/DMF_적용보고서.md)으로 읽을 수 있습니다. [최종 제출 묶음](DMF%20적용/최종/ICT%20안전%20PBL_DMF%20적용_제출자료.zip)도 제공합니다.
 
 | 입력 | 처리 | 확인 자료 |
-| --- | --- | --- |
-| 기존 센서 코드와 측정 CSV | 원본 해시·버전·제한 조건과 감사 이력 확인 | [DMF 적용 1차](docs/revisions/dmf-1.md) · [자료 폴더](DMF%20적용/1차) · [전체 비교](docs/revisions/dmf-1.patch) |
+| :--- | :--- | :--- |
+| **기존 센서 코드와 측정 CSV** | 원본 해시·버전·제한 조건과 감사 이력 확인 | [DMF 적용 1차](docs/revisions/dmf-1.md) · [자료 폴더](DMF%20적용/1차) · [전체 비교](docs/revisions/dmf-1.patch) |
 
 <a name="️-차수와-자료-둘러보기"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 차수와 자료 둘러보기
 
 [**전체 차수·파일별 변화 보기 →**](docs/REVISION_INDEX.md)
 
 | 차수·자료 | 자료 |
-| --- | --- |
-| 1차 | 자료 폴더·원본 [자료 폴더](%EC%BD%94%EB%93%9C/1%EC%B0%A8)<br>상세 설명 [상세 설명](docs/revisions/step-1.md)<br>직전 비교·범위 [전체 비교·범위](docs/revisions/step-1.patch) |
-| 최종 | 자료 폴더·원본 [자료 폴더](%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85)<br>상세 설명 [상세 설명](docs/revisions/step-2.md)<br>직전 비교·범위 [전체 비교·범위](docs/revisions/step-2.patch) |
-| DMF 적용 1차 | 자료 폴더 [자료 폴더](DMF%20적용/1차) · **상세** [설명](docs/revisions/dmf-1.md) · 비교 [전체 비교](docs/revisions/dmf-1.patch) |
-| DMF 적용 최종 | 1차 납품 묶음·[자료 폴더](DMF%20적용/최종) · [상세 설명](docs/revisions/dmf-1.md) · [전체 비교](docs/revisions/dmf-1.patch) |
+| :---: | :--- |
+| **1차** | 자료 폴더·원본 [자료 폴더](%EC%BD%94%EB%93%9C/1%EC%B0%A8)<br>상세 설명 [상세 설명](docs/revisions/step-1.md)<br>직전 비교·범위 [전체 비교·범위](docs/revisions/step-1.patch) |
+| **최종** | 자료 폴더·원본 [자료 폴더](%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85)<br>상세 설명 [상세 설명](docs/revisions/step-2.md)<br>직전 비교·범위 [전체 비교·범위](docs/revisions/step-2.patch) |
+| **DMF 적용 1차** | 자료 폴더 [자료 폴더](DMF%20적용/1차) · **상세** [설명](docs/revisions/dmf-1.md) · 비교 [전체 비교](docs/revisions/dmf-1.patch) |
+| **DMF 적용 최종** | 1차 납품 묶음·[자료 폴더](DMF%20적용/최종) · [상세 설명](docs/revisions/dmf-1.md) · [전체 비교](docs/revisions/dmf-1.patch) |
 
 
 <a name="overview"></a>
 
 <a name="‍-제가-구현한-부분"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 제가 구현한 부분
 
-DHT11·AM1008W-K 센서 수집, LCD·RGB LED 표시, Arduino 시리얼 출력과 Python CSV 수집기를 작성했습니다. 이 저장소에는 제가 구현한 센서·기록 코드와 측정 자료를 정리합니다.
+**DHT11·AM1008W-K 센서 수집, LCD·RGB LED 표시, Arduino 시리얼 출력과 Python CSV 수집기를 작성했습니다.**
+
+이 저장소에는 제가 구현한 센서·기록 코드와 측정 자료를 정리합니다.
 
 <a name="-주요-개발-내용"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 주요 개발 내용
 
 AM1008W-K를 더해 일곱 센서 값과 세 LCD 화면·종합 RGB 등급을 구성합니다.
@@ -122,13 +141,16 @@ AM1008W-K를 더해 일곱 센서 값과 세 LCD 화면·종합 RGB 등급을 �
 <a name="input-processing-output"></a>
 
 <a name="-입력처리출력"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 입력·처리·출력
 
 | 단계 | 이 프로젝트에서 다루는 내용 |
-| --- | --- |
-| 입력 | DHT11·AM1008W-K 측정값 |
-| 처리 | Arduino I²C 센싱·LCD·LED, UART 수신 검사 |
-| 출력 | 측정 화면·RGB 표시·타임스탬프 CSV |
+| :---: | :--- |
+| **입력** | DHT11·AM1008W-K 측정값 |
+| **처리** | Arduino I²C 센싱·LCD·LED, UART 수신 검사 |
+| **출력** | 측정 화면·RGB 표시·타임스탬프 CSV |
 
 
 ---
@@ -136,6 +158,9 @@ AM1008W-K를 더해 일곱 센서 값과 세 LCD 화면·종합 RGB 등급을 �
 <a name="introduction"></a>
 
 <a name="-프로젝트-소개"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 프로젝트 소개
 
 센서로 읽은 실내 환경을 화면과 불빛으로 확인하고 PC에 기록하는 프로젝트입니다.
@@ -145,6 +170,7 @@ DHT11과 AM1008W-K의 측정 값을 아두이노에서 읽어 실내 환경을 �
 PC에서는 Python 프로그램이 시리얼 데이터를 받아 수신 시각과 함께 CSV에 저장합니다.
 
 <a name="-프로젝트-연계와-담당-범위"></a>
+
 ### 프로젝트 연계와 담당 범위
 
 이 코드는 [ICT-IndoorAD 실내 환경 프로젝트](https://github.com/ICT-IndoorAD)에 참여하면서 곽윤석(Kwak Yunsuk)이 직접 작성한 담당 부분을 정리한 것입니다. 아두이노 센서 측정·LCD·RGB LED 제어와 Python 시리얼·CSV 기록 코드를 차수별로 담았습니다.
@@ -155,13 +181,13 @@ PC에서는 Python 프로그램이 시리얼 데이터를 받아 수신 시각�
 이 저장소의 설명과 구현 범위는 위 개인 담당 코드에 한정합니다. 공동 프로젝트의 다른 참여자가 작성한 부분은 각 참여자의 저장소에서 확인해 주세요.
 
 | 기능 | 동작 |
-| --- | --- |
-| 온습도 측정 | DHT11과 AM1008W-K에서 각각 온도·습도 수집 |
-| 공기질 측정 | AM1008W-K의 CO ₂, VOC 단계, PM2.5 수집 |
-| LCD 표시 | DHT → AM 온습도 → 공기질 화면을 약 3초마다 전환 |
-| LED 표시 | 좋음·보통·나쁨·매우 나쁨을 색으로 구분 |
-| 데이터 기록 | 약 1초 간격의 시리얼 데이터를 CSV에 누적 저장 |
-| 오류 처리 | 실패한 센서 항목은 빈칸으로 전송, 모든 값이 빈 행은 저장 제외 |
+| :---: | :--- |
+| **온습도 측정** | DHT11과 AM1008W-K에서 각각 온도·습도 수집 |
+| **공기질 측정** | AM1008W-K의 CO ₂, VOC 단계, PM2.5 수집 |
+| **LCD 표시** | DHT → AM 온습도 → 공기질 화면을 약 3초마다 전환 |
+| **LED 표시** | 좋음·보통·나쁨·매우 나쁨을 색으로 구분 |
+| **데이터 기록** | 약 1초 간격의 시리얼 데이터를 CSV에 누적 저장 |
+| **오류 처리** | 실패한 센서 항목은 빈칸으로 전송, 모든 값이 빈 행은 저장 제외 |
 
 ```mermaid
 flowchart LR
@@ -176,9 +202,14 @@ flowchart LR
 <a name="repository-structure"></a>
 
 <a name="-저장소-구성"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 저장소 구성
 
-초기 온습도 실험과 공기질 센서를 추가한 최종 코드를 함께 보관합니다. 주요 경로는 다음과 같습니다.
+**초기 온습도 실험과 공기질 센서를 추가한 최종 코드를 함께 보관합니다.**
+
+주요 경로는 다음과 같습니다.
 
 ```text
 .
@@ -204,26 +235,37 @@ flowchart LR
 <a name="hardware"></a>
 
 <a name="-하드웨어-연결"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 하드웨어 연결
 
-센서를 연결하기 전에 보드 종류를 확인하세요. 아래 핀은 현재 스케치 설정이며 A4/A5는 Arduino Uno 계열 기준입니다. 다른 보드에서는 해당 보드의 SDA/SCL 핀을 사용하세요.
+**센서를 연결하기 전에 보드 종류를 확인하세요.**
+
+아래 핀은 현재 스케치 설정이며 A4/A5는 Arduino Uno 계열 기준입니다. 다른 보드에서는 해당 보드의 SDA/SCL 핀을 사용하세요.
 
 | 부품 | 연결 / 설정 |
-| --- | --- |
-| DHT11 | 데이터 핀 D2, 코드의 `DHTTYPE = DHT11` |
-| AM1008W-K | I²C 버전, SDA → A4 / SCL → A5, 주소 `0x28` |
-| 16×2 I²C LCD | SDA → A4 / SCL → A5, 주소 `0x27` |
-| RGB LED | R → D9 / G → D10 / B → D11 |
-| PC 연결 | USB 시리얼, `9600 baud` |
+| :---: | :--- |
+| **DHT11** | 데이터 핀 D2, 코드의 `DHTTYPE = DHT11` |
+| **AM1008W-K** | I²C 버전, SDA → A4 / SCL → A5, 주소 `0x28` |
+| **16×2 I²C LCD** | SDA → A4 / SCL → A5, 주소 `0x27` |
+| **RGB LED** | R → D9 / G → D10 / B → D11 |
+| **PC 연결** | USB 시리얼, `9600 baud` |
 
-AM1008W-K와 LCD는 같은 I²C 버스를 공유합니다. 전원 전압은 각 부품 사양에 맞추고 GND를 공통으로 연결하세요. LED에는 적절한 전류 제한 저항을 사용하세요. 현재 LED 제어는 HIGH에서 켜지는 방식이므로 공통 애노드 LED는 제어 논리를 반전해야 합니다.
+AM1008W-K와 LCD는 같은 I²C 버스를 공유합니다. 전원 전압은 각 부품 사양에 맞추고 GND를 공통으로 연결하세요. LED에는 적절한 전류 제한 저항을 사용하세요.
+
+현재 LED 제어는 HIGH에서 켜지는 방식이므로 공통 애노드 LED는 제어 논리를 반전해야 합니다.
 
 <a name="quick-start"></a>
 
 <a name="-빠른-시작"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 빠른 시작
 
 <a name="-1-아두이노에-스케치-업로드"></a>
+
 ### 1. 아두이노에 스케치 업로드
 
 1. Arduino IDE에서 `코드/최종/아두이노 코드/dht_am1008w_lcd_csv/dht_am1008w_lcd_csv.ino`를 엽니다.
@@ -234,6 +276,7 @@ AM1008W-K와 LCD는 같은 I²C 버스를 공유합니다. 전원 전압은 각 
 DHT22를 사용하면 `DHTTYPE`을 `DHT22`로 바꾸세요. LCD 주소가 다르면 `LiquidCrystal_I2C lcd(0x27, 16, 2)`의 주소를 실제 장치 주소로 수정하세요.
 
 <a name="-2-python-환경-준비"></a>
+
 ### 2. Python 환경 준비
 
 저장소 최상위 폴더에서 실행합니다.
@@ -243,6 +286,7 @@ python -m pip install -r "코드/최종/requirements.txt"
 ```
 
 <a name="-3-포트-설정-및-기록-시작"></a>
+
 ### 3. 포트 설정 및 기록 시작
 
 `pc_csv_logger.py`의 `PORT`를 실제 아두이노 포트로 바꿉니다. 기본값은 `COM4`입니다.
@@ -263,12 +307,15 @@ python pc_csv_logger.py
 <a name="data-settings"></a>
 
 <a name="-데이터-구성"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 데이터 구성
 
 CSV는 PC 수신 시각과 센서 값 7개로 구성됩니다. `timestamp`는 PC의 로컬 시각이며 시간대 정보는 포함하지 않습니다.
 
 | 열 | 의미 | 단위 |
-| --- | --- | --- |
+| :---: | :--- | :---: |
 | `timestamp` | PC에서 데이터를 수신한 시각 | `YYYY-MM-DD HH:MM:SS` |
 | `dht_temp_C` | DHT 온도 | °C |
 | `dht_humi_pct` | DHT 상대습도 | % |
@@ -283,33 +330,41 @@ CSV는 PC 수신 시각과 센서 값 7개로 구성됩니다. `timestamp`는 PC
 <a name="led-thresholds"></a>
 
 <a name="-led-표시-기준"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## LED 표시 기준
 
-현재 코드에 구현된 프로젝트 판정 기준입니다. 각 항목을 평가한 뒤 가장 나쁜 등급을 최종 색으로 표시합니다. 아래 범위는 서로 겹치지 않도록 코드의 판정 순서를 반영했습니다.
+**현재 코드에 구현된 프로젝트 판정 기준입니다.**
+
+각 항목을 평가한 뒤 가장 나쁜 등급을 최종 색으로 표시합니다. 아래 범위는 서로 겹치지 않도록 코드의 판정 순서를 반영했습니다.
 
 | 항목 | 초록 좋음 | 노랑 보통 | 빨강 나쁨 | 보라 매우 나쁨 |
-| --- | --- | --- | --- | --- |
-| 온도 (°C) | 20 이상 26 미만 | 18 이상 20 미만 / 26 이상 28 미만 | 15 이상 18 미만 / 28 이상 30 미만 | 15 미만 / 30 이상 |
-| 습도 (%) | 40–60 | 30 이상 40 미만 / 60 초과 70 이하 | 20 이상 30 미만 / 70 초과 80 이하 | 20 미만 / 80 초과 |
-| CO₂ (ppm) | 800 미만 | 800 이상 1000 미만 | 1000 이상 1500 미만 | 1500 이상 |
-| VOC 단계 | 0–1 | 2 | 3 이상 | 해당 없음 |
-| PM2.5 (µg/m³) | 15 이하 | 15 초과 35 이하 | 35 초과 75 이하 | 75 초과 |
+| :--- | :--- | :--- | :--- | :--- |
+| **온도 (°C)** | 20 이상 26 미만 | 18 이상 20 미만 / 26 이상 28 미만 | 15 이상 18 미만 / 28 이상 30 미만 | 15 미만 / 30 이상 |
+| **습도 (%)** | 40–60 | 30 이상 40 미만 / 60 초과 70 이하 | 20 이상 30 미만 / 70 초과 80 이하 | 20 미만 / 80 초과 |
+| **CO₂ (ppm)** | 800 미만 | 800 이상 1000 미만 | 1000 이상 1500 미만 | 1500 이상 |
+| **VOC 단계** | 0–1 | 2 | 3 이상 | 해당 없음 |
+| **PM2.5 (µg/m³)** | 15 이하 | 15 초과 35 이하 | 35 초과 75 이하 | 75 초과 |
 
 모든 센서 읽기가 실패하면 LED는 꺼집니다. 이 표는 코드 동작을 설명하며 공식 환경·건강 판정 기준을 제시하는 표가 아닙니다.
 
 <a name="troubleshooting"></a>
 
 <a name="️-문제-해결"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 문제 해결
 
 | 증상 | 확인할 내용 |
-| --- | --- |
-| 시리얼 포트를 열 수 없음 | `PORT` 설정, USB 연결, 다른 프로그램의 포트 사용 여부 |
-| LCD에 글자가 나오지 않음 | I²C 주소, SDA/SCL 연결, 대비 조절 |
+| :--- | :--- |
+| **시리얼 포트를 열 수 없음** | `PORT` 설정, USB 연결, 다른 프로그램의 포트 사용 여부 |
+| **LCD에 글자가 나오지 않음** | I²C 주소, SDA/SCL 연결, 대비 조절 |
 | `AM1008W Error` 표시 | I²C 버전 여부, 주소 `0x28`, 배선·전원, 프레임 및 체크섬 |
 | `DHT Sensor Error` 표시 | 데이터 핀 D2, 센서 종류, 배선 |
-| CSV에 일부 값이 빈 칸 | 해당 센서 읽기 실패 여부 |
-| LED 색상이 예상과 다름 | 모든 측정 항목 중 가장 나쁜 등급, LED 종류 및 배선 |
+| **CSV에 일부 값이 빈 칸** | 해당 센서 읽기 실패 여부 |
+| **LED 색상이 예상과 다름** | 모든 측정 항목 중 가장 나쁜 등급, LED 종류 및 배선 |
 
 ---
 
@@ -322,12 +377,15 @@ CSV는 PC 수신 시각과 센서 값 7개로 구성됩니다. `timestamp`는 PC
 
 
 <a name="-측정-원본과-프로젝트-문서"></a>
+
+<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
+
 ## 측정 원본과 프로젝트 문서
 
 | 자료 | 파일 |
-| --- | --- |
-| 1차 측정 | [dht_log.csv](코드/1차/dht_log.csv) |
-| 최종 측정 | [air_log.csv](코드/최종/CSV%20파이썬%20코드/air_log.csv) |
+| :---: | :---: |
+| **1차 측정** | [dht_log.csv](코드/1차/dht_log.csv) |
+| **최종 측정** | [air_log.csv](코드/최종/CSV%20파이썬%20코드/air_log.csv) |
 
 CSV는 저장된 전체 기록입니다. 파일의 처음과 마지막 시각 사이가 중단 없는 연속 측정을 뜻하지는 않습니다. 큰 CSV는 내려 받아 확인합니다.
 
