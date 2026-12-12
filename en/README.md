@@ -1,22 +1,17 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="indoor-air-monitor-project"></a>
-<h1 align="center" id="project-title">Indoor Air Monitor Project</h1>
-<p align="center">Read air-quality sensors, display the readings and log them to CSV.</p>
-<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Indoor-Air-Monitor-Project"><strong>Open explorer ↗</strong></a></p>
-<p align="center"><a href="docs/levels/level1.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/levels/level2.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/levels/level3.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/levels/level4.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/levels/level5.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Indoor Air Monitor Project</h1>
+<p>Read air-quality sensors, display the readings and log them to CSV.</p>
+<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Indoor-Air-Monitor-Project">Open explorer ↗</a></p>
+<p><a href="docs/levels/level1.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/levels/level2.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/levels/level3.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/levels/level4.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/levels/level5.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="-indoor-air-monitor-project"></a>
 
-
-
 An Arduino-based indoor air-quality measurement and PC logging project.
 
 <!-- project-levels:start -->
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Choose a reading level
 
@@ -30,7 +25,6 @@ An Arduino-based indoor air-quality measurement and PC logging project.
 
 Every guide covers the same project and all revisions. The existing detailed content is preserved below.
 <!-- project-levels:end -->
-
 
 **Technical field:** Embedded systems and IoT › Sensor communication › I²C, UART, display, and CSV
 
@@ -46,8 +40,6 @@ Every guide covers the same project and all revisions. The existing detailed con
 <a name="implementation-details"></a>
 
 <a name="-센서-프레임에서-csv-한-행까지"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## From a sensor frame to a CSV row
 
@@ -83,9 +75,6 @@ All grade boundaries and error-handling functions are linked in the final-revisi
 
 [Code, conditions, observations, and full comparisons for every revision (Korean source)](../docs/REVISION_INDEX.md)
 
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## DMF application materials
 
 These separate practice materials apply data-management concepts from [DMF](https://github.com/leecursion/DMF) while preserving the existing sensor measurements and CSV records.
@@ -100,8 +89,6 @@ This does not represent new sensor measurements or an official DMF release. Read
 
 <a name="️-차수와-자료-둘러보기"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Browse revisions and materials
 
 [**All revisions and file changes →** (Korean source)](../docs/REVISION_INDEX.md)
@@ -113,22 +100,17 @@ This does not represent new sensor measurements or an official DMF release. Read
 | **DMF application Revision 1** | [Material folder](../DMF%20적용/1차) · **Details:** [Description (Korean source)](../docs/revisions/dmf-1.md) · Comparison: [Full comparison](../docs/revisions/dmf-1.patch) |
 | **DMF application final** | Revision 1 deliverable archive·[Material folder](../DMF%20적용/최종) · [Details (Korean source)](../docs/revisions/dmf-1.md) · [Full comparison](../docs/revisions/dmf-1.patch) |
 
-
 <a name="overview"></a>
 
 <a name="‍-제가-구현한-부분"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## My implementation
 
-**I wrote DHT11/AM1008W-K sensor collection, LCD/RGB LED display, Arduino serial output, and the Python CSV logger.**
+I wrote DHT11/AM1008W-K sensor collection, LCD/RGB LED display, Arduino serial output, and the Python CSV logger.
 
 This repository organizes my sensor/logging code and measurement materials.
 
 <a name="-주요-개발-내용"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Main development work
 
@@ -148,8 +130,6 @@ The final logger includes format checks and timestamps. Prepare the sensors, wir
 
 <a name="-입력처리출력"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Input, processing, and output
 
 | Stage | What this project covers |
@@ -158,14 +138,11 @@ The final logger includes format checks and timestamps. Prepare the sensors, wir
 | **Processing** | Arduino I²C sensing, LCD/LED display, and UART reception checks |
 | **Output** | Measurement screens, RGB indication, and timestamped CSV |
 
-
 ---
 
 <a name="introduction"></a>
 
 <a name="-프로젝트-소개"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Project overview
 
@@ -213,11 +190,9 @@ flowchart LR
 
 <a name="-저장소-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Repository structure
 
-**The initial temperature/humidity experiment and final code with the air-quality sensor are preserved together.**
+The initial temperature/humidity experiment and final code with the air-quality sensor are preserved together.
 
 Main paths:
 
@@ -246,8 +221,6 @@ Main paths:
 
 <a name="-하드웨어-연결"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Hardware connections
 
 **Check your board before connecting sensors.**
@@ -269,8 +242,6 @@ Use appropriate current-limiting resistors for the LED. Current LED control turn
 <a name="quick-start"></a>
 
 <a name="-빠른-시작"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Quick start
 
@@ -318,8 +289,6 @@ Stop with `Ctrl+C`. The file is created in the current working directory; an exi
 
 <a name="-데이터-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Data
 
 CSV contains PC reception time and 7 sensor values. `timestamp` is the PC's local time without timezone information.
@@ -343,11 +312,9 @@ Rows with partial sensor failures retain valid readings. Check measurement dates
 
 <a name="-led-표시-기준"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LED thresholds
 
-**These are the project's grading rules implemented in the current code.**
+These are the project's grading rules implemented in the current code.
 
 Each item is evaluated and the worst grade determines the final color. The ranges below reflect code evaluation order without overlaps.
 
@@ -364,8 +331,6 @@ If all sensor reads fail, the LED turns off. This table describes code behavior;
 <a name="troubleshooting"></a>
 
 <a name="️-문제-해결"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Troubleshooting
 
@@ -387,10 +352,7 @@ Indoor-environment sensing project
 
 </div>
 
-
 <a name="-측정-원본과-프로젝트-문서"></a>
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Original measurements and project documents
 
@@ -402,6 +364,5 @@ Indoor-environment sensing project
 The CSV files are the complete saved records. The interval between a file's first and last timestamp does not establish uninterrupted continuous measurement.
 
 Download large CSV files to inspect them.
-
 
 [**Measurement row counts, times, and columns →** (Korean source)](../docs/DATA.md)

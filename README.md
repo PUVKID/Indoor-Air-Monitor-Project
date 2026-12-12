@@ -1,22 +1,17 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
 <a name="indoor-air-monitor-project"></a>
-<h1 align="center" id="project-title">Indoor Air Monitor Project</h1>
-<p align="center">온습도와 공기질을 측정하고 실시간 표시와 CSV 기록을 연결합니다.</p>
-<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Indoor-Air-Monitor-Project"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ky/mark-static.svg"><img src="assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<h1 id="project-title">Indoor Air Monitor Project</h1>
+<p>온습도와 공기질을 측정하고 실시간 표시와 CSV 기록을 연결합니다.</p>
+<p><a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Indoor-Air-Monitor-Project">웹에서 보기 ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <a name="-indoor-air-monitor-project"></a>
 
-
-
 Arduino 기반 실내 공기질 측정과 PC 기록 프로젝트입니다.
 
 <!-- project-levels:start -->
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 읽는 수준 선택
 
@@ -30,7 +25,6 @@ Arduino 기반 실내 공기질 측정과 PC 기록 프로젝트입니다.
 
 모든 안내는 같은 프로젝트와 전체 차수를 다룹니다. 기존 상세 본문은 아래에 계속 보존합니다.
 <!-- project-levels:end -->
-
 
 **기술 분류:** 임베디드·IoT › 센서 통신 › I²C·UART·표시·CSV
 
@@ -46,8 +40,6 @@ Arduino 기반 실내 공기질 측정과 PC 기록 프로젝트입니다.
 <a name="implementation-details"></a>
 
 <a name="-센서-프레임에서-csv-한-행까지"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 센서 프레임에서 CSV 한 행까지
 
@@ -77,9 +69,6 @@ PC 시각은 센서 자체 시각이 아니며, 저장된 예시 CSV를 새 공�
 
 [각 차수의 코드·조건·관측·전체 비교](docs/REVISION_INDEX.md)
 
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## DMF 적용 자료
 
 기존 센서 측정·CSV 기록을 보존하면서 [DMF](https://github.com/leecursion/DMF)의 데이터 관리 개념을 적용한 별도 실습 자료입니다.
@@ -94,8 +83,6 @@ PC 시각은 센서 자체 시각이 아니며, 저장된 예시 CSV를 새 공�
 
 <a name="️-차수와-자료-둘러보기"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 차수와 자료 둘러보기
 
 [**전체 차수·파일별 변화 보기 →**](docs/REVISION_INDEX.md)
@@ -107,22 +94,17 @@ PC 시각은 센서 자체 시각이 아니며, 저장된 예시 CSV를 새 공�
 | **DMF 적용 1차** | 자료 폴더 [자료 폴더](DMF%20적용/1차) · **상세** [설명](docs/revisions/dmf-1.md) · 비교 [전체 비교](docs/revisions/dmf-1.patch) |
 | **DMF 적용 최종** | 1차 납품 묶음·[자료 폴더](DMF%20적용/최종) · [상세 설명](docs/revisions/dmf-1.md) · [전체 비교](docs/revisions/dmf-1.patch) |
 
-
 <a name="overview"></a>
 
 <a name="‍-제가-구현한-부분"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 제가 구현한 부분
 
-**DHT11·AM1008W-K 센서 수집, LCD·RGB LED 표시, Arduino 시리얼 출력과 Python CSV 수집기를 작성했습니다.**
+DHT11·AM1008W-K 센서 수집, LCD·RGB LED 표시, Arduino 시리얼 출력과 Python CSV 수집기를 작성했습니다.
 
 이 저장소에는 제가 구현한 센서·기록 코드와 측정 자료를 정리합니다.
 
 <a name="-주요-개발-내용"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 주요 개발 내용
 
@@ -142,8 +124,6 @@ AM1008W-K를 더해 일곱 센서 값과 세 LCD 화면·종합 RGB 등급을 �
 
 <a name="-입력처리출력"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 입력·처리·출력
 
 | 단계 | 이 프로젝트에서 다루는 내용 |
@@ -152,14 +132,11 @@ AM1008W-K를 더해 일곱 센서 값과 세 LCD 화면·종합 RGB 등급을 �
 | **처리** | Arduino I²C 센싱·LCD·LED, UART 수신 검사 |
 | **출력** | 측정 화면·RGB 표시·타임스탬프 CSV |
 
-
 ---
 
 <a name="introduction"></a>
 
 <a name="-프로젝트-소개"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 프로젝트 소개
 
@@ -203,8 +180,6 @@ flowchart LR
 
 <a name="-저장소-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 저장소 구성
 
 **초기 온습도 실험과 공기질 센서를 추가한 최종 코드를 함께 보관합니다.**
@@ -236,8 +211,6 @@ flowchart LR
 
 <a name="-하드웨어-연결"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 하드웨어 연결
 
 **센서를 연결하기 전에 보드 종류를 확인하세요.**
@@ -259,8 +232,6 @@ AM1008W-K와 LCD는 같은 I²C 버스를 공유합니다. 전원 전압은 각 
 <a name="quick-start"></a>
 
 <a name="-빠른-시작"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 빠른 시작
 
@@ -308,8 +279,6 @@ python pc_csv_logger.py
 
 <a name="-데이터-구성"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 데이터 구성
 
 CSV는 PC 수신 시각과 센서 값 7개로 구성됩니다. `timestamp`는 PC의 로컬 시각이며 시간대 정보는 포함하지 않습니다.
@@ -331,8 +300,6 @@ CSV는 PC 수신 시각과 센서 값 7개로 구성됩니다. `timestamp`는 PC
 
 <a name="-led-표시-기준"></a>
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LED 표시 기준
 
 **현재 코드에 구현된 프로젝트 판정 기준입니다.**
@@ -352,8 +319,6 @@ CSV는 PC 수신 시각과 센서 값 7개로 구성됩니다. `timestamp`는 PC
 <a name="troubleshooting"></a>
 
 <a name="️-문제-해결"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 문제 해결
 
@@ -375,10 +340,7 @@ CSV는 PC 수신 시각과 센서 값 7개로 구성됩니다. `timestamp`는 PC
 
 </div>
 
-
 <a name="-측정-원본과-프로젝트-문서"></a>
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 측정 원본과 프로젝트 문서
 
@@ -388,6 +350,5 @@ CSV는 PC 수신 시각과 센서 값 7개로 구성됩니다. `timestamp`는 PC
 | **최종 측정** | [air_log.csv](코드/최종/CSV%20파이썬%20코드/air_log.csv) |
 
 CSV는 저장된 전체 기록입니다. 파일의 처음과 마지막 시각 사이가 중단 없는 연속 측정을 뜻하지는 않습니다. 큰 CSV는 내려 받아 확인합니다.
-
 
 [**측정 행 수·시각·열 구성 확인 →**](docs/DATA.md)

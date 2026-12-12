@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="step-2.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Indoor-Air-Monitor-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fstep-2.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="step-2.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Indoor-Air-Monitor-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fstep-2.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -26,8 +25,6 @@ DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -63,7 +60,7 @@ RGB LED는 색을 바꾸어 상태를 나타내는 불빛입니다. baud는 장�
 
 ### LEVEL 1 · 준비하고 확인할 것
 
-**DHT sensor library와 LiquidCrystal_I2C를 지원하는 Arduino IDE·보드·USB 포트를 준비합니다.**
+DHT sensor library와 LiquidCrystal_I2C를 지원하는 Arduino IDE·보드·USB 포트를 준비합니다.
 
 Python에는 pyserial이 필요합니다. LCD의 I²C 주소와 실제 보드 SDA/SCL을 확인합니다.
 
@@ -145,7 +142,6 @@ pyserial
 
 **코드의 0·1·2·3 등급 판정 순서:** 15 이하/35 이하/75 이하/그 이상
 
-
 읽기에 성공한 모든 항목의 최대 등급을 초록·노랑·빨강·보라로 표시하고 둘 다 실패하면 LED를 끕니다. 이 값은 프로젝트의 표시 규칙입니다.
 
 PC의 `parse_line`은 쉼표 7 필드, 각 필드 숫자 또는 빈 칸, 적어도 하나의 값 존재를 요구합니다.
@@ -184,7 +180,6 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 
 **코드의 선언:** `정의=[     "dht_temp_C",     "dht_humi_pct",     "am_temp_C",     "am_humi_pct",     "co2_ppm",     "voc_level",     "pm25_ugm3", ]`
 
-
 </details>
 
 1. 보드와 센서·LCD·RGB LED 배선을 확인합니다.
@@ -206,15 +201,12 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 
 [자료 폴더](../../%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](step-2.patch) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -331,7 +323,6 @@ pyserial
 
 **코드의 0·1·2·3 등급 판정 순서:** 15 이하/35 이하/75 이하/그 이상
 
-
 읽기에 성공한 모든 항목의 최대 등급을 초록·노랑·빨강·보라로 표시하고 둘 다 실패하면 LED를 끕니다. 이 값은 프로젝트의 표시 규칙입니다.
 
 PC의 `parse_line`은 쉼표 7 필드, 각 필드 숫자 또는 빈 칸, 적어도 하나의 값 존재를 요구합니다.
@@ -370,7 +361,6 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 
 **코드의 선언:** `정의=[     "dht_temp_C",     "dht_humi_pct",     "am_temp_C",     "am_humi_pct",     "co2_ppm",     "voc_level",     "pm25_ugm3", ]`
 
-
 </details>
 
 ### LEVEL 2 · 관측과 해석을 구분하기
@@ -387,15 +377,12 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 
 [자료 폴더](../../%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](step-2.patch) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -485,7 +472,6 @@ pyserial
 
 **코드의 0·1·2·3 등급 판정 순서:** 15 이하/35 이하/75 이하/그 이상
 
-
 읽기에 성공한 모든 항목의 최대 등급을 초록·노랑·빨강·보라로 표시하고 둘 다 실패하면 LED를 끕니다. 이 값은 프로젝트의 표시 규칙입니다.
 
 PC의 `parse_line`은 쉼표 7 필드, 각 필드 숫자 또는 빈 칸, 적어도 하나의 값 존재를 요구합니다.
@@ -523,7 +509,6 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 **설정·옵션:** [`COLUMNS`](../../%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85/CSV%20%ED%8C%8C%EC%9D%B4%EC%8D%AC%20%EC%BD%94%EB%93%9C/pc_csv_logger.py#L11)
 
 **코드의 선언:** `정의=[     "dht_temp_C",     "dht_humi_pct",     "am_temp_C",     "am_humi_pct",     "co2_ppm",     "voc_level",     "pm25_ugm3", ]`
-
 
 </details>
 
@@ -566,15 +551,12 @@ parse_line은 센서 값 7 필드가 숫자 또는 빈 칸인지 확인합니다
 
 [자료 폴더](../../%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](step-2.patch) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -605,7 +587,7 @@ parse_line은 센서 값 7 필드가 숫자 또는 빈 칸인지 확인합니다
 
 ### LEVEL 4 · 조건·변경·결과를 함께 검토하기
 
-**DHT sensor library와 LiquidCrystal_I2C를 지원하는 Arduino IDE·보드·USB 포트를 준비합니다.**
+DHT sensor library와 LiquidCrystal_I2C를 지원하는 Arduino IDE·보드·USB 포트를 준비합니다.
 
 Python에는 pyserial이 필요합니다. LCD의 I²C 주소와 실제 보드 SDA/SCL을 확인합니다.
 
@@ -687,7 +669,6 @@ pyserial
 
 **코드의 0·1·2·3 등급 판정 순서:** 15 이하/35 이하/75 이하/그 이상
 
-
 읽기에 성공한 모든 항목의 최대 등급을 초록·노랑·빨강·보라로 표시하고 둘 다 실패하면 LED를 끕니다. 이 값은 프로젝트의 표시 규칙입니다.
 
 PC의 `parse_line`은 쉼표 7 필드, 각 필드 숫자 또는 빈 칸, 적어도 하나의 값 존재를 요구합니다.
@@ -726,7 +707,6 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 
 **코드의 선언:** `정의=[     "dht_temp_C",     "dht_humi_pct",     "am_temp_C",     "am_humi_pct",     "co2_ppm",     "voc_level",     "pm25_ugm3", ]`
 
-
 </details>
 
 출력 CSV는 현재 작업 폴더에 누적됩니다. 새 측정은 OUTPUT_FILE을 다른 이름으로 지정해 기존 측정 원본과 분리합니다. timestamp는 PC 수신 시각이며 센서 자체 시각이나 중단 없는 연속 측정 보증이 아닙니다.
@@ -757,19 +737,14 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 
 <a id="reading-level-5"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## LEVEL 5 - Expert
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](step-2.patch) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
 
-
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85) · [← 이전: 1차](step-1.md)
 
 <a name="-목적과-이-차수의-역할"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 목적과 이 차수의 역할
 
@@ -778,8 +753,6 @@ DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 
 <a name="features"></a>
 
 <a name="-핵심-기능과-보존-범위"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 핵심 기능과 보존 범위
 
@@ -799,10 +772,7 @@ DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 
 
 **이 차수에서 확인할 내용:** 기본 포트 COM4, 9600 baud로 수신하고 UTF-8 air_log.csv에 PC 시각을 앞에 붙여 8 열로 저장합니다.
 
-
 <a name="-입력처리출력"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 입력·처리·출력
 
@@ -815,8 +785,6 @@ DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 
 <a name="usage"></a>
 
 <a name="️-화면과-사용-흐름"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 화면과 사용 흐름
 
@@ -831,8 +799,6 @@ DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 
 
 <a name="-실제-자료-구성"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실제 자료 구성
 
 | 경로 | 자료 종류 |
@@ -845,8 +811,6 @@ DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 
 
 <a name="-주요-모듈과-코드-읽기"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 주요 모듈과 코드 읽기
 
 | 파일 | 원문에 정의된 역할·구성 |
@@ -858,11 +822,9 @@ DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 
 
 <a name="-설치-환경과-실행사용법"></a>
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 설치 환경과 실행·사용법
 
-**DHT sensor library와 LiquidCrystal_I2C를 지원하는 Arduino IDE·보드·USB 포트를 준비합니다.**
+DHT sensor library와 LiquidCrystal_I2C를 지원하는 Arduino IDE·보드·USB 포트를 준비합니다.
 
 Python에는 pyserial이 필요합니다. LCD의 I²C 주소와 실제 보드 SDA/SCL을 확인합니다.
 
@@ -952,7 +914,6 @@ pyserial
 
 **코드의 0·1·2·3 등급 판정 순서:** 15 이하/35 이하/75 이하/그 이상
 
-
 읽기에 성공한 모든 항목의 최대 등급을 초록·노랑·빨강·보라로 표시하고 둘 다 실패하면 LED를 끕니다. 이 값은 프로젝트의 표시 규칙입니다.
 
 PC의 `parse_line`은 쉼표 7 필드, 각 필드 숫자 또는 빈 칸, 적어도 하나의 값 존재를 요구합니다.
@@ -991,14 +952,11 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 
 **코드의 선언:** `정의=[     "dht_temp_C",     "dht_humi_pct",     "am_temp_C",     "am_humi_pct",     "co2_ppm",     "voc_level",     "pm25_ugm3", ]`
 
-
 </details>
 
 <a name="results"></a>
 
 <a name="-처리-결과와-출력-읽기"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 처리 결과와 출력 읽기
 
@@ -1007,8 +965,6 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 새 측정은 OUTPUT_FILE을 다른 이름으로 지정해 기존 측정 원본과 분리합니다. timestamp는 PC 수신 시각이며 센서 자체 시각이나 중단 없는 연속 측정 보증이 아닙니다.
 
 <a name="️-제약과-문제-해결"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 제약과 문제 해결
 
@@ -1021,8 +977,6 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 <a name="changes"></a>
 
 <a name="-직전-자료와-전체-비교"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 직전 자료와 전체 비교
 
@@ -1054,4 +1008,3 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 [프로젝트](../../README.md) · [전체 차수](../REVISION_INDEX.md) · [원본 자료](../../%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85) · [← 이전: 1차](step-1.md)
 
 </details>
-

@@ -1,12 +1,11 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../README.md"><img src="../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="dmf-1.md">한국어</a> &nbsp; · &nbsp; <a href="../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Indoor-Air-Monitor-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fdmf-1.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="#reading-level-1"><img src="../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="#reading-level-2"><img src="../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="#reading-level-3"><img src="../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="#reading-level-4"><img src="../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="#reading-level-5"><img src="../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="dmf-1.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Indoor-Air-Monitor-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fdmf-1.md">웹에서 보기 ↗</a></p>
+<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 # DMF 적용 1차
 
-**기존 실내 공기질 프로젝트에 DMF 데이터 관리 개념을 적용한 별도 차수입니다.**
+기존 실내 공기질 프로젝트에 DMF 데이터 관리 개념을 적용한 별도 차수입니다.
 
 기존 1차와 최종 자료를 보존합니다. DMF 적용 최종은 이 1차의 납품 묶음이며 새 개발 차수나 별도 실험이 아닙니다.
 
@@ -14,8 +13,6 @@
 <summary><strong>LEVEL 1 · Beginner — 목적과 동작부터</strong></summary>
 
 <a id="reading-level-1"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 1 - Beginner
 
@@ -53,15 +50,12 @@ CSV에서 값이 비어 있으면 0으로 바꾸지 않으며, 시간 간격이 
 
 기록 사이가 1초보다 긴 곳도 47,462 곳이므로 계속 측정했다고 단정하지 않습니다.
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 2 · Explorer — 구성과 연결 원리</strong></summary>
 
 <a id="reading-level-2"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 2 - Explorer
 
@@ -90,15 +84,12 @@ CSV에서 값이 비어 있으면 0으로 바꾸지 않으며, 시간 간격이 
 
 인접 유효 행에서 1초를 넘는 간격은 47,462개입니다. 시각에는 시간대가 기록되지 않았습니다.
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 3 · Practitioner — 준비·실행·결과 확인</strong></summary>
 
 <a id="reading-level-3"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 3 - Practitioner
 
@@ -144,15 +135,12 @@ AM 다섯 값은 각 691,887개이며 결측은 각 295개입니다.
 
 각 수치와 단위는 분석 JSON과 원문을 확인하세요.
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 4 · Advanced — 구현·설계·실패 처리</strong></summary>
 
 <a id="reading-level-4"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 4 - Advanced
 
@@ -181,15 +169,12 @@ AM 다섯 값은 각 691,887개이며 결측은 각 295개입니다.
 
 유효 행의 인접 시각 간격이 1초를 넘는 경우 47,462건을 연속 관측으로 바꾸어 해석하지 않습니다.
 
-
 </details>
 
 <details>
 <summary><strong>LEVEL 5 · Expert — 근거·프로토콜·한계 검토</strong></summary>
 
 <a id="reading-level-5"></a>
-
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## LEVEL 5 - Expert
 
@@ -236,8 +221,6 @@ Arduino 규칙 재현 등급은 좋음 30·보통 165·나쁨 96·매우 나쁨 
 
 공인 안전 판정이 아닙니다.
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 사용과 자료
 
 | 단계 | 명령 또는 자료 |
@@ -257,8 +240,6 @@ Arduino 규칙 재현 등급은 좋음 30·보통 165·나쁨 96·매우 나쁨 
 
 PDF는 생성된 HTML 보고서의 인쇄 본이며 검증 도구가 직접 생성하거나 DMF 체인에 봉인한 파일은 아닙니다.
 
-<img src="../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실행과 검사 범위
 
 저장된 실행 결과는 **12개 검사 항목 PASS**입니다.
@@ -266,4 +247,3 @@ PDF는 생성된 HTML 보고서의 인쇄 본이며 검증 도구가 직접 생�
 별도 자동 검사 29개 중 27개가 통과했고 2개는 실행 환경의 권한 조건 때문에 건너뛰었습니다. PDF 인쇄 본은 7 쪽입니다. 이 결과는 실제 장치 재측정이나 센서 보정을 의미하지 않습니다.
 
 </details>
-

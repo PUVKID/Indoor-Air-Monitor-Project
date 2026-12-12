@@ -11,8 +11,6 @@
 
 <a name="-열-구성"></a>
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 열 구성
 
 ### 1차

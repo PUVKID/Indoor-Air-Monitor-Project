@@ -1,7 +1,6 @@
 <!-- ky-reader:start -->
-<p align="center"><a href="../../../README.md"><img src="../../../assets/ky/mark.svg" alt="Home" width="24"/></a> &nbsp; <a href="DMF_%EC%A0%81%EC%9A%A9%EB%B3%B4%EA%B3%A0%EC%84%9C.md">한국어</a> &nbsp; · &nbsp; <a href="../../../en/README.md">English overview</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Indoor-Air-Monitor-Project&amp;view=doc&amp;file=DMF+%EC%A0%81%EC%9A%A9%2F1%EC%B0%A8%2F%EC%8B%A4%ED%96%89%EA%B2%B0%EA%B3%BC%2FDMF_%EC%A0%81%EC%9A%A9%EB%B3%B4%EA%B3%A0%EC%84%9C.md"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../../../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../../../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../../../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../../../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../../../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../../../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><a href="../../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="DMF_%EC%A0%81%EC%9A%A9%EB%B3%B4%EA%B3%A0%EC%84%9C.md">한국어</a> &nbsp;·&nbsp; <a href="../../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Indoor-Air-Monitor-Project&amp;view=doc&amp;file=DMF+%EC%A0%81%EC%9A%A9%2F1%EC%B0%A8%2F%EC%8B%A4%ED%96%89%EA%B2%B0%EA%B3%BC%2FDMF_%EC%A0%81%EC%9A%A9%EB%B3%B4%EA%B3%A0%EC%84%9C.md">웹에서 보기 ↗</a></p>
+<p><a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1</a> &nbsp;·&nbsp; <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2</a> &nbsp;·&nbsp; <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3</a> &nbsp;·&nbsp; <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4</a> &nbsp;·&nbsp; <a href="../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5</a></p>
 <!-- ky-reader:end -->
 
 # ICT 안전 수업 · 공기질 프로젝트 DMF 적용보고서
@@ -9,8 +8,6 @@
 ICT 안전 수업에서 개발한 실내 공기질 프로젝트의 코드와 측정 원본을 보존하고, DMF의 해시·머클·버전·Restrict·감사 라이브러리를 실제 적용했습니다.
 
 **원본 세 파일의 바이트 보존을 검증했습니다.** v1·v2는 이번 적용 묶음에서 생성한 로컬 버전이며 기존 프로젝트 차수나 과거 편집 기록이 아닙니다.
-
-<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 적용 대상과 흐름
 
@@ -20,19 +17,15 @@ ICT 안전 수업에서 개발한 실내 공기질 프로젝트의 코드와 측
 | **기록** | USB 9600 baud → Python → air_log.csv | 수집기와 CSV 원문 바이트 보존 |
 | **검증** | 원본 → 스냅샷 → CSV 재분석 → 버전·감사 대조 | 로컬 실행형 적용 산출물 |
 
-<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실제 기록 범위
 
 | 항목 | 관측값 | 해석 |
-| :--- | ---: | :--- |
+| :--- | :--- | :--- |
 | **전체 데이터 행** | 692182 | 헤더 제외, 원본 전체 순회 |
 | **유효 / 분석 제외** | 692182 / 0 | 원본은 제외 행도 그대로 보존 |
 | **첫 기록 / 마지막 기록** | 2026-10-03 00:29:31 / 2026-10-14 14:44:49 | 파일 순서 기준, 시간대 미기록 |
 | **1초 초과 인접 간격** | 47462 | 연속 측정 보장을 뜻하지 않음 |
 | **시간 역행 / 인접 같은 시각** | 0 / 0 | 유효 행의 인접 시각 비교 |
-
-<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 센서별 관측값
 
@@ -46,8 +39,6 @@ ICT 안전 수업에서 개발한 실내 공기질 프로젝트의 코드와 측
 | **VOC 단계** | voc_level | 센서 단계 | 691887 | 295 | 0 | 3 |
 | **PM2.5** | pm25_ugm3 | µg/m³ | 691887 | 295 | 1 | 887 |
 
-<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 원본 보존
 
 | 파일 | 바이트 | SHA-256 |
@@ -56,16 +47,12 @@ ICT 안전 수업에서 개발한 실내 공기질 프로젝트의 코드와 측
 | **CSV 파이썬 코드/pc_csv_logger.py** | 2265 | dfa31ebcbd9c9cac22ded7ebf55585364af4b969873891c12eec8bac09358dbd |
 | **CSV 파이썬 코드/air_log.csv** | 34551203 | 3e3584574c83d8fe56a69d263862194f5dab620308e8b133d00eb14b4be40bcc |
 
-<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 버전과 제한 검사
 
 | 로컬 버전 | 실제 생성 내용 | manifest_root |
 | :---: | :--- | :--- |
 | **v1** | 원본 세 파일과 처리 규칙의 최초 봉인 | 1f4a09bbca53eca6e9252f94cabd63a672241e55d3314b8b2c83d12a746d6e6c |
 | **v2** | 같은 원본에 실측 CSV 분석 추가 | 4c561f3c3900ec4374fc792ab2855dfbc312320b2b5c306319011e989b7de82f |
-
-<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 프로젝트 코드 등급 재현
 
@@ -75,8 +62,6 @@ ICT 안전 수업에서 개발한 실내 공기질 프로젝트의 코드와 측
 | **보통** | 165 | 읽힌 센서 항목 중 가장 높은 코드 등급 |
 | **나쁨** | 96 | 읽힌 센서 항목 중 가장 높은 코드 등급 |
 | **매우 나쁨** | 691891 | 읽힌 센서 항목 중 가장 높은 코드 등급 |
-
-<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 검증 범위
 
@@ -95,12 +80,10 @@ ICT 안전 수업에서 개발한 실내 공기질 프로젝트의 코드와 측
 | **보고서·검증 JSON 일치** | 통과 |
 | **도구 생성 파일 전체 크기·SHA-256** | 통과 |
 
-<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 감사 이력
 
 | 순서 | 실제 작업 | UTC 작업시각 |
-| :---: | :--- | :--- |
+| ---: | :--- | :--- |
 | **1** | source.snapshot | 2026-11-20T07:00:11.224669Z |
 | **2** | analysis.generated | 2026-11-20T07:00:11.224669Z |
 
@@ -110,8 +93,6 @@ ICT 안전 수업에서 개발한 실내 공기질 프로젝트의 코드와 측
 
 PDF 해시는 별도 제출 파일 목록에서 확인합니다.
 
-<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 적용 범위와 남은 한계
 
 - 실제 센서 재측정·장치 업로드·보정 정확도를 검사한 결과가 아닙니다.
@@ -120,8 +101,6 @@ PDF 해시는 별도 제출 파일 목록에서 확인합니다.
 - DMF 서버·API·승인·권한·Shadow/Official 승격은 구현하지 않았습니다.
 - 외부 서명·타임스탬프·WORM이 없어 증거 전체를 다시 작성할 수 있는 주체까지 탐지하지 못합니다.
 - DMF 라이선스가 확인되지 않아 외부 소스를 동봉하지 않고 별도 체크아웃을 사용합니다.
-
-<img src="../../../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 재현과 출처
 
