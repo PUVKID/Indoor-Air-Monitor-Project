@@ -1,7 +1,12 @@
-<!-- ky-reader:start -->
-<p><a href="../../README.md">프로젝트</a> &nbsp;·&nbsp; <a href="dmf-1.md">한국어</a> &nbsp;·&nbsp; <a href="../../en/README.md">English overview</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=Indoor-Air-Monitor-Project&amp;view=doc&amp;file=docs%2Frevisions%2Fdmf-1.md">웹에서 보기 ↗</a></p>
-<p><a href="#reading-level-1">LEVEL 1</a> &nbsp;·&nbsp; <a href="#reading-level-2">LEVEL 2</a> &nbsp;·&nbsp; <a href="#reading-level-3">LEVEL 3</a> &nbsp;·&nbsp; <a href="#reading-level-4">LEVEL 4</a> &nbsp;·&nbsp; <a href="#reading-level-5">LEVEL 5</a></p>
-<!-- ky-reader:end -->
+<!-- portfolio-doc-nav:start -->
+
+[프로젝트 개요](../../README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Indoor-Air-Monitor-Project&view=doc&file=docs%2Frevisions%2Fdmf-1.md)
+
+**읽기 수준** · [1 입문](#user-content-reading-level-1) · [2 초급](#user-content-reading-level-2) · [3 중급](#user-content-reading-level-3) · [4 고급](#user-content-reading-level-4) · [5 전문가](#user-content-reading-level-5)
+
+[한국어](dmf-1.md) · [English overview](../../en/README.md)
+
+<!-- portfolio-doc-nav:end -->
 
 # DMF 적용 1차
 
@@ -14,7 +19,9 @@
 
 <a id="reading-level-1"></a>
 
-## LEVEL 1 - Beginner
+<a id="level-1---beginner"></a>
+
+## 레벨 1 · 입문
 
 ### LEVEL 1 · 기존 자료가 달라졌는지 확인하기
 
@@ -57,7 +64,9 @@ CSV에서 값이 비어 있으면 0으로 바꾸지 않으며, 시간 간격이 
 
 <a id="reading-level-2"></a>
 
-## LEVEL 2 - Explorer
+<a id="level-2---explorer"></a>
+
+## 레벨 2 · 초급
 
 ### LEVEL 2 · 자료와 기록이 이어지는 방식
 
@@ -91,7 +100,9 @@ CSV에서 값이 비어 있으면 0으로 바꾸지 않으며, 시간 간격이 
 
 <a id="reading-level-3"></a>
 
-## LEVEL 3 - Practitioner
+<a id="level-3---practitioner"></a>
+
+## 레벨 3 · 중급
 
 ### LEVEL 3 · 준비와 실행
 
@@ -142,7 +153,9 @@ AM 다섯 값은 각 691,887개이며 결측은 각 295개입니다.
 
 <a id="reading-level-4"></a>
 
-## LEVEL 4 - Advanced
+<a id="level-4---advanced"></a>
+
+## 레벨 4 · 고급
 
 ### LEVEL 4 · 구현 경계와 실패 처리
 
@@ -176,7 +189,9 @@ AM 다섯 값은 각 691,887개이며 결측은 각 295개입니다.
 
 <a id="reading-level-5"></a>
 
-## LEVEL 5 - Expert
+<a id="level-5---expert"></a>
+
+## 레벨 5 · 전문가
 
 ### LEVEL 5 · 재현과 검증의 경계
 

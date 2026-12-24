@@ -1,5 +1,11 @@
 # 변경 기록
 
+<!-- portfolio-doc-nav:start -->
+
+[프로젝트 개요](README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Indoor-Air-Monitor-Project&view=doc&file=CHANGELOG.md)
+
+<!-- portfolio-doc-nav:end -->
+
 ## 2026-11-20·DMF 적용 1차
 
 - **기존 센서 코드와 측정 CSV에 대한 원본 보존과 무결성·버전·감사 이력 검증 자료를 별도 차수로 정리했습니다.**

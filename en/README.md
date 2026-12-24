@@ -2,6 +2,14 @@
 <a name="indoor-air-monitor-project"></a>
 <p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=Indoor-Air-Monitor-Project"><img alt="PUVKID" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/logo.svg" width="38" /></a></p>
 <h1 id="project-title">Indoor Air Quality Monitor</h1>
+
+<!-- portfolio-doc-nav:start -->
+
+[한국어](../README.md) · [English](README.md) · [View portfolio ↗](https://puvkid.github.io/PUVKID/?lang=en#project=Indoor-Air-Monitor-Project&view=rounds)
+
+**Reading levels** · [1 Beginner](docs/levels/level1.md) · [2 Explorer](docs/levels/level2.md) · [3 Practitioner](docs/levels/level3.md) · [4 Advanced](docs/levels/level4.md) · [5 Expert](docs/levels/level5.md)
+
+<!-- portfolio-doc-nav:end -->
 <p>Read air-quality sensors, display the readings and log them to CSV.</p>
 <p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=Indoor-Air-Monitor-Project">Open portfolio ↗</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Indoor-Air-Monitor-Project&amp;view=rounds">Revisions</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=Indoor-Air-Monitor-Project&amp;view=docs">Documents</a> &nbsp;·&nbsp; <a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a></p>
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Indoor-Air-Monitor-Project-dark.svg" /><img alt="Temperature and air sensors → Arduino sampling → LCD and RGB LED → Serial data → Timestamped CSV" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/Indoor-Air-Monitor-Project-light.svg" width="540" /></picture></p>
