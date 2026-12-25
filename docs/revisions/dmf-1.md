@@ -124,8 +124,12 @@ CSV에서 값이 비어 있으면 0으로 바꾸지 않으며, 시간 간격이 
 | **오류** | 경로 누락, DMF 커밋·소스 불일치, 원본·봉인·버전 체인·감사 기록 불일치를 각각 확인합니다. |
 
 ```powershell
-python tools/dmf_air_quality.py build --source-root "D:/2026/수요일 PBL/코드/최종" --output "D:/2026/수요일 PBL/DMF 적용/재현결과" --dmf-root "D:/2026/수요일 PBL/DMF 적용/work/DMF"
-python tools/dmf_air_quality.py verify --source-root "D:/2026/수요일 PBL/코드/최종" --output "D:/2026/수요일 PBL/DMF 적용/재현결과" --dmf-root "D:/2026/수요일 PBL/DMF 적용/work/DMF"
+# 저장소의 DMF 적용/1차 폴더에서 실행하세요. 아래 경로는 실제 환경에 맞게 입력합니다.
+$SourceRoot = 'PATH_TO_ORIGINAL_INPUT'
+$OutputRoot = 'PATH_TO_NEW_OUTPUT'
+$DmfRoot = 'PATH_TO_PINNED_DMF_CHECKOUT'
+python tools/dmf_air_quality.py build --source-root "$SourceRoot" --output "$OutputRoot" --dmf-root "$DmfRoot"
+python tools/dmf_air_quality.py verify --source-root "$SourceRoot" --output "$OutputRoot" --dmf-root "$DmfRoot"
 ```
 
 위 명령은 이 작업 환경의 경로 예시이며 자료 폴더에서 실행합니다.
