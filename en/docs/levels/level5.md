@@ -13,3 +13,9 @@ Inspect time gaps and the number of valid samples per hour before comparing hour
 The timestamp records PC reception time.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
+
+## Materials at this reading level
+
+- [Revision 1 · Temperature and humidity logging](../revisions/step-1.md#user-content-reading-level-5)
+- [Final sensor revision · Seven fields and local status](../revisions/step-2.md#user-content-reading-level-5)
+- [DMF application · Integrity of saved logs](../revisions/dmf-1.md#user-content-reading-level-5)

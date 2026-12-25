@@ -13,3 +13,9 @@
 The CSV records how it changes over time.
 
 [Full project guide](../../README.md) · [Korean level 1](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)
+
+## Materials at this reading level
+
+- [Revision 1 · Temperature and humidity logging](../revisions/step-1.md#user-content-reading-level-1)
+- [Final sensor revision · Seven fields and local status](../revisions/step-2.md#user-content-reading-level-1)
+- [DMF application · Integrity of saved logs](../revisions/dmf-1.md#user-content-reading-level-1)

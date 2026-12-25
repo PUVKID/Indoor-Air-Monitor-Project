@@ -2,7 +2,7 @@
 
 [프로젝트 개요](../../README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=Indoor-Air-Monitor-Project&view=doc&file=%EC%BD%94%EB%93%9C%2F%EC%B5%9C%EC%A2%85%2FREADME.md)
 
-[한국어](README.md) · [English overview](../../en/README.md) · [LEVEL 1](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [LEVEL 2](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [LEVEL 3](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [LEVEL 4](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [LEVEL 5](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
+[한국어](README.md) · [English overview](../../en/README.md) · [LEVEL 1](../../docs/revisions/step-2.md#user-content-reading-level-1) · [LEVEL 2](../../docs/revisions/step-2.md#user-content-reading-level-2) · [LEVEL 3](../../docs/revisions/step-2.md#user-content-reading-level-3) · [LEVEL 4](../../docs/revisions/step-2.md#user-content-reading-level-4) · [LEVEL 5](../../docs/revisions/step-2.md#user-content-reading-level-5)
 
 <!-- portfolio-doc-nav:end -->
 
@@ -11,6 +11,8 @@
 <a name="-실내-공기질-모니터링"></a>
 
 # 실내 공기질 모니터링
+
+[English reading guide](../../en/docs/revisions/step-2.md)
 
 ### 수요일 PBL · Arduino × Python
 
@@ -50,11 +52,11 @@
 
 | 레벨 | 읽는 목적 |
 | :---: | :--- |
-| **[LEVEL 1 - Beginner](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md)** | 목적과 입력·출력을 쉬운 말로 이해하기 |
-| **[LEVEL 2 - Explorer](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md)** | 주요 기능과 전체 처리 흐름 살펴보기 |
-| **[LEVEL 3 - Practitioner](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)** | 설정·실행 순서와 결과 확인하기 |
-| **[LEVEL 4 - Advanced](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md)** | 구현 선택과 조건·한계 비교하기 |
-| **[LEVEL 5 - Expert](../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)** | 세부 근거와 재현 조건 검토하기 |
+| **[LEVEL 1 - Beginner](../../docs/revisions/step-2.md#user-content-reading-level-1)** | 목적과 입력·출력을 쉬운 말로 이해하기 |
+| **[LEVEL 2 - Explorer](../../docs/revisions/step-2.md#user-content-reading-level-2)** | 주요 기능과 전체 처리 흐름 살펴보기 |
+| **[LEVEL 3 - Practitioner](../../docs/revisions/step-2.md#user-content-reading-level-3)** | 설정·실행 순서와 결과 확인하기 |
+| **[LEVEL 4 - Advanced](../../docs/revisions/step-2.md#user-content-reading-level-4)** | 구현 선택과 조건·한계 비교하기 |
+| **[LEVEL 5 - Expert](../../docs/revisions/step-2.md#user-content-reading-level-5)** | 세부 근거와 재현 조건 검토하기 |
 
 </details>
 <!-- user-levels:end -->
@@ -204,7 +206,7 @@ CSV는 PC 수신 시각과 센서 값 7개로 구성됩니다. `timestamp`는 PC
 
 ## LED 표시 기준
 
-**현재 코드에 구현된 프로젝트 판정 기준입니다.**
+**현재 코드에 구현된 프로젝트 LED 표시 기준입니다.** 색상은 장치의 표시 규칙이며 센서 교정이나 실내 안전 판정을 대신할 수 없습니다.
 
 각 항목을 평가한 뒤 가장 나쁜 등급을 최종 색으로 표시합니다. 아래 범위는 서로 겹치지 않도록 코드의 판정 순서를 반영했습니다.
 

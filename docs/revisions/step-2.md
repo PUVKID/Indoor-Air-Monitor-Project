@@ -35,6 +35,8 @@ DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 
 
 ## 레벨 1 · 입문
 
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-1)
+
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
 
 DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 순환합니다.
@@ -219,6 +221,8 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 
 ## 레벨 2 · 초급
 
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-2)
+
 ### LEVEL 2 · 목적과 구성의 연결
 
 DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 순환합니다.
@@ -397,6 +401,8 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 
 ## 레벨 3 · 중급
 
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-3)
+
 ### LEVEL 3 · 이 차수를 준비하는 범위
 
 DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 순환합니다.
@@ -572,6 +578,8 @@ parse_line은 센서 값 7 필드가 숫자 또는 빈 칸인지 확인합니다
 <a id="level-4---advanced"></a>
 
 ## 레벨 4 · 고급
+
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-4)
 
 ### LEVEL 4 · 설계 의도와 검토 경계
 
@@ -753,6 +761,10 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 <a id="level-5---expert"></a>
 
 ## 레벨 5 · 전문가
+
+PC 기록기는 비어 있지 않은 값에 Python의 float 변환을 시도합니다. nan과 inf 같은 표기도 형식 검사를 통과할 수 있습니다. 유한한 센서값을 확인하려면 별도 검사 근거가 필요합니다.
+
+[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-5)
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](step-2.patch) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->

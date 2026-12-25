@@ -13,3 +13,9 @@ Close the serial monitor before starting the Python logger.
 Check the port, use 9600 baud and write a fresh CSV for a new session.
 
 [Full project guide](../../README.md) · [Korean level 3](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)
+
+## Materials at this reading level
+
+- [Revision 1 · Temperature and humidity logging](../revisions/step-1.md#user-content-reading-level-3)
+- [Final sensor revision · Seven fields and local status](../revisions/step-2.md#user-content-reading-level-3)
+- [DMF application · Integrity of saved logs](../revisions/dmf-1.md#user-content-reading-level-3)

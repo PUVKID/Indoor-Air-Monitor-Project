@@ -1,0 +1,45 @@
+# Final sensor revision · Seven fields and local status
+
+[Project overview](../../README.md#browse-revisions-and-materials) · [한국어](../../../docs/revisions/step-2.md)
+
+[1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
+
+<a id="reading-level-1"></a>
+
+## LEVEL 1 · Beginner
+
+The later sketch adds AM1008W-K readings to the DHT values. The local screen cycles through readings and the RGB indicator uses the highest warning grade among successful reads.
+
+[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-1) · [Previous material](step-1.md#user-content-reading-level-1) · [Next material](dmf-1.md#user-content-reading-level-1)
+
+<a id="reading-level-2"></a>
+
+## LEVEL 2 · Explorer
+
+The seven fields are the two DHT readings, two AM temperature/humidity readings, CO₂ in ppm, the sensor’s VOC level and PM2.5 in µg/m³. Temperature and humidity use the conversions defined in the sketch.
+
+[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-2) · [Previous material](step-1.md#user-content-reading-level-2) · [Next material](dmf-1.md#user-content-reading-level-2)
+
+<a id="reading-level-3"></a>
+
+## LEVEL 3 · Practitioner
+
+The default logger uses COM4 at 9600 baud and adds a PC timestamp as the eighth CSV column. Partial blanks are retained and all-empty rows are discarded.
+
+[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-3) · [Previous material](step-1.md#user-content-reading-level-3) · [Next material](dmf-1.md#user-content-reading-level-3)
+
+<a id="reading-level-4"></a>
+
+## LEVEL 4 · Advanced
+
+At I²C address 0x28, the sketch checks the 25-byte response length, header 0x16 and XOR checksum. If both sensors fail, the indicator turns off.
+
+[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-4) · [Previous material](step-1.md#user-content-reading-level-4) · [Next material](dmf-1.md#user-content-reading-level-4)
+
+<a id="reading-level-5"></a>
+
+## LEVEL 5 · Expert
+
+The PC logger checks whether each nonblank field can be parsed by Python float. Its format check also accepts nan and inf, and does not establish finite values, sensor calibration or safe exposure.
+
+[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-5) · [Previous material](step-1.md#user-content-reading-level-5) · [Next material](dmf-1.md#user-content-reading-level-5)

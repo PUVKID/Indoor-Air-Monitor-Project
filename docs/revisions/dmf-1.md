@@ -23,6 +23,8 @@
 
 ## 레벨 1 · 입문
 
+[English · same level](../../en/docs/revisions/dmf-1.md#user-content-reading-level-1)
+
 ### LEVEL 1 · 기존 자료가 달라졌는지 확인하기
 
 | 입력 | 처리·확인 | 범위 |
@@ -68,6 +70,8 @@ CSV에서 값이 비어 있으면 0으로 바꾸지 않으며, 시간 간격이 
 
 ## 레벨 2 · 초급
 
+[English · same level](../../en/docs/revisions/dmf-1.md#user-content-reading-level-2)
+
 ### LEVEL 2 · 자료와 기록이 이어지는 방식
 
 | 입력 | 처리·확인 | 범위 |
@@ -103,6 +107,8 @@ CSV에서 값이 비어 있으면 0으로 바꾸지 않으며, 시간 간격이 
 <a id="level-3---practitioner"></a>
 
 ## 레벨 3 · 중급
+
+[English · same level](../../en/docs/revisions/dmf-1.md#user-content-reading-level-3)
 
 ### LEVEL 3 · 준비와 실행
 
@@ -161,6 +167,8 @@ AM 다섯 값은 각 691,887개이며 결측은 각 295개입니다.
 
 ## 레벨 4 · 고급
 
+[English · same level](../../en/docs/revisions/dmf-1.md#user-content-reading-level-4)
+
 ### LEVEL 4 · 구현 경계와 실패 처리
 
 | 입력 | 처리·확인 | 범위 |
@@ -196,6 +204,8 @@ AM 다섯 값은 각 691,887개이며 결측은 각 295개입니다.
 <a id="level-5---expert"></a>
 
 ## 레벨 5 · 전문가
+
+[English · same level](../../en/docs/revisions/dmf-1.md#user-content-reading-level-5)
 
 ### LEVEL 5 · 재현과 검증의 경계
 

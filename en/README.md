@@ -95,7 +95,7 @@ This does not represent new sensor measurements or an official DMF release. Read
 
 | Input | Processing | Supporting materials |
 | :--- | :--- | :--- |
-| **Existing sensor code and measurement CSV** | Check original hashes, versions, restrictions, and audit history | [DMF application Revision 1 (Korean source)](../docs/revisions/dmf-1.md) · [Material folder](../DMF%20적용/1차) · [Full comparison](../docs/revisions/dmf-1.patch) |
+| **Existing sensor code and measurement CSV** | Check original hashes, versions, restrictions, and audit history | [English reading guide](docs/revisions/dmf-1.md) · [한국어](../docs/revisions/dmf-1.md) · [Material folder](../DMF%20적용/1차) · [Full comparison](../docs/revisions/dmf-1.patch) |
 
 <a name="️-차수와-자료-둘러보기"></a>
 
@@ -105,10 +105,10 @@ This does not represent new sensor measurements or an official DMF release. Read
 
 | Revision or material | Materials |
 | :--- | :--- |
-| **Revision 1** | Folder/original: [Material folder](../%EC%BD%94%EB%93%9C/1%EC%B0%A8)<br>Description: [Details (Korean source)](../docs/revisions/step-1.md)<br>Previous comparison/scope: [Full comparison and scope](../docs/revisions/step-1.patch) |
-| **Final** | Folder/original: [Material folder](../%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85)<br>Description: [Details (Korean source)](../docs/revisions/step-2.md)<br>Previous comparison/scope: [Full comparison and scope](../docs/revisions/step-2.patch) |
-| **DMF application Revision 1** | [Material folder](../DMF%20적용/1차) · **Details:** [Description (Korean source)](../docs/revisions/dmf-1.md) · Comparison: [Full comparison](../docs/revisions/dmf-1.patch) |
-| **DMF application final** | Revision 1 deliverable archive·[Material folder](../DMF%20적용/최종) · [Details (Korean source)](../docs/revisions/dmf-1.md) · [Full comparison](../docs/revisions/dmf-1.patch) |
+| **Revision 1** | Folder/original: [Material folder](../%EC%BD%94%EB%93%9C/1%EC%B0%A8)<br>Description: [English reading guide](docs/revisions/step-1.md) · [한국어](../docs/revisions/step-1.md)<br>Previous comparison/scope: [Full comparison and scope](../docs/revisions/step-1.patch) |
+| **Final** | Folder/original: [Material folder](../%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85)<br>Description: [English reading guide](docs/revisions/step-2.md) · [한국어](../docs/revisions/step-2.md)<br>Previous comparison/scope: [Full comparison and scope](../docs/revisions/step-2.patch) |
+| **DMF application Revision 1** | [Material folder](../DMF%20적용/1차) · **Details:** [English reading guide](docs/revisions/dmf-1.md) · [한국어](../docs/revisions/dmf-1.md) · Comparison: [Full comparison](../docs/revisions/dmf-1.patch) |
+| **DMF application final** | Revision 1 deliverable archive·[Material folder](../DMF%20적용/최종) · [English reading guide](docs/revisions/dmf-1.md) · [한국어](../docs/revisions/dmf-1.md) · [Full comparison](../docs/revisions/dmf-1.patch) |
 
 <a name="overview"></a>
 
@@ -324,7 +324,7 @@ Rows with partial sensor failures retain valid readings. Check measurement dates
 
 ## LED thresholds
 
-These are the project's grading rules implemented in the current code.
+These thresholds control the project’s LED colors. The color display does not establish sensor calibration or whether the room is safe.
 
 Each item is evaluated and the worst grade determines the final color. The ranges below reflect code evaluation order without overlaps.
 

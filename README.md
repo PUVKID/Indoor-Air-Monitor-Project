@@ -55,7 +55,7 @@ Arduino 기반 실내 공기질 측정과 PC 기록 프로젝트입니다.
 
 Arduino는 DHT11과 AM1008W-K를 읽어 LCD·RGB LED·시리얼로 출력하고, PC의 `pc_csv_logger.py`는 수신 시각을 붙여 저장합니다.
 
-1차는 온도와 습도 2개 값, 최종은 DHT 온습도·AM 온습도·CO ₂·VOC·PM2.5의 7개 측정값을 다룹니다. 최종 CSV는 timestamp를 앞에 붙인 8 열이며 air_log.csv로 분리해 저장합니다.
+1차는 온도와 습도 2개 값, 최종은 DHT 온습도·AM 온습도·CO₂·VOC·PM2.5의 7개 측정값을 다룹니다. 최종 CSV는 timestamp를 앞에 붙인 8열이며 air_log.csv로 분리해 저장합니다.
 
 최종 `readAM1008W`는 주소 0x28의 25바이트 응답에서 헤더 0x16·길이·XOR 체크섬을 확인합니다.
 
@@ -89,7 +89,7 @@ PC 시각은 센서 자체 시각이 아니며, 저장된 예시 CSV를 새 공�
 
 | 입력 | 처리 | 확인 자료 |
 | :--- | :--- | :--- |
-| **기존 센서 코드와 측정 CSV** | 원본 해시·버전·제한 조건과 감사 이력 확인 | [DMF 적용 1차](docs/revisions/dmf-1.md) · [자료 폴더](DMF%20적용/1차) · [전체 비교](docs/revisions/dmf-1.patch) |
+| **기존 센서 코드와 측정 CSV** | 원본 해시·버전·제한 조건과 감사 이력 확인 | [DMF 적용 1차](docs/revisions/dmf-1.md) · [English](en/docs/revisions/dmf-1.md) · [자료 폴더](DMF%20적용/1차) · [전체 비교](docs/revisions/dmf-1.patch) |
 
 <a name="️-차수와-자료-둘러보기"></a>
 
@@ -99,10 +99,10 @@ PC 시각은 센서 자체 시각이 아니며, 저장된 예시 CSV를 새 공�
 
 | 차수·자료 | 자료 |
 | :---: | :--- |
-| **1차** | 자료 폴더·원본 [자료 폴더](%EC%BD%94%EB%93%9C/1%EC%B0%A8)<br>상세 설명 [상세 설명](docs/revisions/step-1.md)<br>직전 비교·범위 [전체 비교·범위](docs/revisions/step-1.patch) |
-| **최종** | 자료 폴더·원본 [자료 폴더](%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85)<br>상세 설명 [상세 설명](docs/revisions/step-2.md)<br>직전 비교·범위 [전체 비교·범위](docs/revisions/step-2.patch) |
-| **DMF 적용 1차** | 자료 폴더 [자료 폴더](DMF%20적용/1차) · **상세** [설명](docs/revisions/dmf-1.md) · 비교 [전체 비교](docs/revisions/dmf-1.patch) |
-| **DMF 적용 최종** | 1차 납품 묶음·[자료 폴더](DMF%20적용/최종) · [상세 설명](docs/revisions/dmf-1.md) · [전체 비교](docs/revisions/dmf-1.patch) |
+| **1차** | 자료 폴더·원본 [자료 폴더](%EC%BD%94%EB%93%9C/1%EC%B0%A8)<br>상세 설명 [상세 설명](docs/revisions/step-1.md) · [English](en/docs/revisions/step-1.md)<br>직전 비교·범위 [전체 비교·범위](docs/revisions/step-1.patch) |
+| **최종** | 자료 폴더·원본 [자료 폴더](%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85)<br>상세 설명 [상세 설명](docs/revisions/step-2.md) · [English](en/docs/revisions/step-2.md)<br>직전 비교·범위 [전체 비교·범위](docs/revisions/step-2.patch) |
+| **DMF 적용 1차** | 자료 폴더 [자료 폴더](DMF%20적용/1차) · **상세** [설명](docs/revisions/dmf-1.md) · [English](en/docs/revisions/dmf-1.md) · 비교 [전체 비교](docs/revisions/dmf-1.patch) |
+| **DMF 적용 최종** | 1차 납품 묶음·[자료 폴더](DMF%20적용/최종) · [상세 설명](docs/revisions/dmf-1.md) · [English](en/docs/revisions/dmf-1.md) · [전체 비교](docs/revisions/dmf-1.patch) |
 
 <a name="overview"></a>
 
@@ -122,7 +122,7 @@ AM1008W-K를 더해 일곱 센서 값과 세 LCD 화면·종합 RGB 등급을 �
 
 최종 수집기는 형식 검사와 시간 기록을 포함합니다. 센서·배선과 라이브러리를 준비한 뒤 실행합니다.
 
-- DHT에 AM1008W 온습도·CO ₂·VOC·PM2.5를 추가하여 LCD 순환 표시와 센서별 위험 등급을 종합합니다.
+- DHT에 AM1008W 온습도·CO₂·VOC·PM2.5를 추가하여 LCD 순환 표시와 센서별 위험 등급을 종합합니다.
 - parse_line이 일곱 필드의 숫자 또는 빈칸 여부를 검사합니다. 일부 센서 실패는 빈 칸으로 남기고 전부 빈 행은 제외합니다.
 - 포트 기본값은 COM4로 바뀌고 air_log.csv를 UTF-8로 저장합니다. PC 수신 시각을 앞에 붙여 총 여덟 열을 기록합니다.
 
@@ -170,7 +170,7 @@ PC에서는 Python 프로그램이 시리얼 데이터를 받아 수신 시각�
 | 기능 | 동작 |
 | :---: | :--- |
 | **온습도 측정** | DHT11과 AM1008W-K에서 각각 온도·습도 수집 |
-| **공기질 측정** | AM1008W-K의 CO ₂, VOC 단계, PM2.5 수집 |
+| **공기질 측정** | AM1008W-K의 CO₂, VOC 단계, PM2.5 수집 |
 | **LCD 표시** | DHT → AM 온습도 → 공기질 화면을 약 3초마다 전환 |
 | **LED 표시** | 좋음·보통·나쁨·매우 나쁨을 색으로 구분 |
 | **데이터 기록** | 약 1초 간격의 시리얼 데이터를 CSV에 누적 저장 |
@@ -312,7 +312,7 @@ CSV는 PC 수신 시각과 센서 값 7개로 구성됩니다. `timestamp`는 PC
 
 ## LED 표시 기준
 
-**현재 코드에 구현된 프로젝트 판정 기준입니다.**
+**현재 코드에 구현된 프로젝트 LED 표시 기준입니다.** 색상은 장치의 표시 규칙이며 센서 교정이나 실내 안전 판정을 대신할 수 없습니다.
 
 각 항목을 평가한 뒤 가장 나쁜 등급을 최종 색으로 표시합니다. 아래 범위는 서로 겹치지 않도록 코드의 판정 순서를 반영했습니다.
 
