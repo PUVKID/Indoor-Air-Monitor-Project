@@ -14,6 +14,10 @@ The timestamp records PC reception time.
 
 [Full project guide](../../README.md) · [Korean level 5](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
 
+## Read the evidence of the preserved log
+
+The DMF record analyzes 692,182 saved rows. It reports 295 blanks in each of the five AM fields and 47,462 gaps over one second between adjacent valid rows. A gap is measured between PC reception timestamps. The stored timestamp has no time-zone information. These figures describe the archived data and documented file-integrity checks. They supply no new readings or sensor calibration result.
+
 ## Materials at this reading level
 
 - [Revision 1 · Temperature and humidity logging](../revisions/step-1.md#user-content-reading-level-5)
