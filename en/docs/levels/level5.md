@@ -16,7 +16,7 @@ The timestamp records PC reception time.
 
 ## Read the evidence of the preserved log
 
-The DMF record analyzes 692,182 saved rows. It reports 295 blanks in each of the five AM fields and 47,462 gaps over one second between adjacent valid rows. A gap is measured between PC reception timestamps. The stored timestamp has no time-zone information. These figures describe the archived data and documented file-integrity checks. They supply no new readings or sensor calibration result.
+The DMF record analyzes 692,182 saved rows. The same 295 rows have blanks in all five AM fields. Both DHT values are present in those rows. Of 692,181 intervals between adjacent PC reception timestamps, 47,462 exceed one second. Of those, 47,460 are two seconds long. The other two are 251 and 261,828 seconds. The number of gaps does not establish how many sensor samples were missed. A gap is measured between PC reception timestamps. The stored timestamp has no time-zone information. These figures describe the archived data and documented file-integrity checks. They supply no new readings or sensor calibration result.
 
 ## Materials at this reading level
 

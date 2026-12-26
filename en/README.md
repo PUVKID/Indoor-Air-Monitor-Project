@@ -371,7 +371,7 @@ Indoor-environment sensing project
 | **Revision 1 measurements** | [dht_log.csv](../코드/1차/dht_log.csv) |
 | **Final measurements** | [air_log.csv](../코드/최종/CSV%20파이썬%20코드/air_log.csv) |
 
-The CSV files are the complete saved records. The interval between a file's first and last timestamp does not establish uninterrupted continuous measurement.
+The CSV files are the complete saved records. The same 295 rows have blanks in all five AM fields. Both DHT values are present in those rows. Of 692,181 intervals between adjacent PC reception timestamps, 47,462 exceed one second. Of those, 47,460 are two seconds long. The other two are 251 and 261,828 seconds. The number of gaps does not establish how many sensor samples were missed. The interval between a file's first and last timestamp does not establish uninterrupted continuous measurement.
 
 Download large CSV files to inspect them.
 

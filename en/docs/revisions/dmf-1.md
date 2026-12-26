@@ -24,7 +24,7 @@ Version v1 records three original files and processing rules. Version v2 adds an
 
 ## LEVEL 3 · Practitioner
 
-The saved analysis includes 692,182 rows and reports 295 blanks in each of the five AM fields. Blanks are preserved as missing observations.
+The saved analysis includes 692,182 rows and reports 295 blanks in each of the five AM fields. Blanks are preserved as missing observations. The same 295 rows have blanks in all five AM fields. Both DHT values are present in those rows. Of 692,181 intervals between adjacent PC reception timestamps, 47,462 exceed one second. Of those, 47,460 are two seconds long. The other two are 251 and 261,828 seconds. The number of gaps does not establish how many sensor samples were missed.
 
 [Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-3) · [Previous · Final sensor revision](step-2.md#user-content-reading-level-3)
 
