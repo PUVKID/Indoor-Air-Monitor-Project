@@ -4,7 +4,7 @@
 
 [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -12,7 +12,7 @@ The later sketch adds AM1008W-K readings to the DHT values. The local screen cyc
 
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-1) · [Previous material](step-1.md#user-content-reading-level-1) · [Next material](dmf-1.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -20,7 +20,7 @@ The seven fields are the two DHT readings, two AM temperature/humidity readings,
 
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-2) · [Previous material](step-1.md#user-content-reading-level-2) · [Next material](dmf-1.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -28,7 +28,7 @@ The default logger uses COM4 at 9600 baud and adds a PC timestamp as the eighth 
 
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-3) · [Previous material](step-1.md#user-content-reading-level-3) · [Next material](dmf-1.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -36,7 +36,7 @@ At I²C address 0x28, the sketch checks the 25-byte response length, header 0x16
 
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-4) · [Previous material](step-1.md#user-content-reading-level-4) · [Next material](dmf-1.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 

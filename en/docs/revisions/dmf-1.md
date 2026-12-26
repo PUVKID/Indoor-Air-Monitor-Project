@@ -4,7 +4,7 @@
 
 [1 Beginner](#user-content-reading-level-1) · [2 Explorer](#user-content-reading-level-2) · [3 Practitioner](#user-content-reading-level-3) · [4 Advanced](#user-content-reading-level-4) · [5 Expert](#user-content-reading-level-5)
 
-<a id="reading-level-1"></a>
+<div id="reading-level-1"></div>
 
 ## LEVEL 1 · Beginner
 
@@ -12,7 +12,7 @@ The DMF exercise checks whether saved sensor code and CSV records match the reco
 
 [Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-1) · [Previous material](step-2.md#user-content-reading-level-1)
 
-<a id="reading-level-2"></a>
+<div id="reading-level-2"></div>
 
 ## LEVEL 2 · Explorer
 
@@ -20,7 +20,7 @@ Version v1 records three original files and processing rules. Version v2 adds an
 
 [Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-2) · [Previous material](step-2.md#user-content-reading-level-2)
 
-<a id="reading-level-3"></a>
+<div id="reading-level-3"></div>
 
 ## LEVEL 3 · Practitioner
 
@@ -28,7 +28,7 @@ The saved analysis includes 692,182 rows and reports 295 blanks in each of the f
 
 [Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-3) · [Previous material](step-2.md#user-content-reading-level-3)
 
-<a id="reading-level-4"></a>
+<div id="reading-level-4"></div>
 
 ## LEVEL 4 · Advanced
 
@@ -36,7 +36,7 @@ The record contains 47,462 intervals longer than one second between adjacent val
 
 [Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-4) · [Previous material](step-2.md#user-content-reading-level-4)
 
-<a id="reading-level-5"></a>
+<div id="reading-level-5"></div>
 
 ## LEVEL 5 · Expert
 
