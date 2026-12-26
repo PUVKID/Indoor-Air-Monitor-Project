@@ -40,6 +40,6 @@ At I²C address 0x28, the sketch checks the 25-byte response length, header 0x16
 
 ## LEVEL 5 · Expert
 
-The PC logger checks whether each nonblank field can be parsed by Python float. Its format check also accepts nan and inf, and does not establish finite values, sensor calibration or safe exposure.
+The serial decoder skips invalid UTF-8 bytes before passing a line to the logger. The logger checks every nonblank field with Python’s `float()`, which also accepts `nan` and `inf`. This format check does not establish finite values, sensor calibration, or safe exposure.
 
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-5) · [Previous · Revision 1 temperature and humidity logging](step-1.md#user-content-reading-level-5) · [Next · DMF log integrity audit](dmf-1.md#user-content-reading-level-5)

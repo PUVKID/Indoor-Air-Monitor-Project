@@ -67,11 +67,11 @@ The display cycles through DHT → AM temperature/humidity → air quality for 3
 
 Padding to 16 characters clears stale text.
 
-The LED displays the worst grade among successfully read sensors and turns off if all reads fail.
+The LED uses the worst display grade assigned by the sketch to a reading it received. It turns off when both sensor reads fail.
 
-- **Reception checks**: PC `parse_line` requires 7 comma-separated fields, each numeric or blank, with at least one value. Headers, invalid column counts, and all-empty rows are not saved; partial failures remain blank.
+- **Reception checks**: PC `parse_line` checks for seven comma-separated fields and requires at least one nonblank field. Nonblank fields must be accepted by Python’s `float()`, including `nan` and `inf`. Headers, rows with the wrong field count, and all-blank rows are skipped. Missing readings in accepted rows stay blank. The serial decoder skips invalid UTF-8 bytes before parsing. This check does not establish that sensor readings are finite or accurate.
 - **Connection and saving**: Defaults are COM4·9600 baud·2-second timeout. Logging begins after a 2-second wait and buffer reset. UTF-8 append mode writes a header only for an empty file and flushes every row.
-- **Shutdown and limitations**: After Ctrl+C, finally closes the port. Automatic port reconnection is not implemented.
+- **Shutdown and limitations**: If Ctrl+C interrupts the logging loop, the `finally` block closes the port. Automatic port reconnection is not implemented.
 
 Before use, check sensor wiring, board, DHT/LCD libraries, pyserial, and the actual PORT.
 
@@ -129,7 +129,7 @@ Adding AM1008W-K provides seven sensor values, three LCD screens, and a combined
 The final logger includes format checks and timestamps. Prepare the sensors, wiring, and libraries before execution.
 
 - AM1008W temperature/humidity, CO₂, VOC, and PM2.5 supplement DHT readings, with a cycling LCD and combined sensor risk grades.
-- parse_line checks whether all seven fields are numbers or blank. Partial sensor failures remain blank; all-empty rows are excluded.
+- `parse_line` checks that the seven fields are blank or accepted by Python’s `float()`. Partial sensor failures remain blank, and all-empty rows are excluded.
 - The default port changes to COM4, and air_log.csv uses UTF-8. PC reception time is prepended, yielding eight columns.
 
 **Materials:** [Revision 1 (Korean source)](../docs/versions/first.md) · [Final (Korean source)](../docs/versions/latest.md) · [Complete history (Korean source)](../docs/VERSIONS.md)
