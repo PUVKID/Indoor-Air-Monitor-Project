@@ -136,7 +136,7 @@ The final logger includes format checks and timestamps. Prepare the sensors, wir
 
 <a name="preview"></a>
 
-<a name="input-processing-output"></a>
+<div id="input-processing-output"></div>
 
 <a name="-입력처리출력"></a>
 
@@ -227,7 +227,7 @@ Main paths:
 - [Python logger](../코드/최종/CSV%20파이썬%20코드/pc_csv_logger.py): Format checking and CSV saving with timestamps.
 - Revision 1 `dht_log.csv` and final `air_log.csv` are preserved in full. See [measurement rows, columns, and times (Korean source)](../docs/DATA.md). Save new measurements under a different filename.
 
-<a name="hardware"></a>
+<div id="hardware"></div>
 
 <a name="-하드웨어-연결"></a>
 
@@ -249,7 +249,7 @@ AM1008W-K and the LCD share the I²C bus. Match supply voltages to component spe
 
 Use appropriate current-limiting resistors for the LED. Current LED control turns on at HIGH; a common-anode LED requires inverted control logic.
 
-<a name="quick-start"></a>
+<div id="quick-start"></div>
 
 <a name="-빠른-시작"></a>
 
@@ -295,7 +295,7 @@ python pc_csv_logger.py
 
 Stop with `Ctrl+C`. The file is created in the current working directory; an existing file is appended to. To separate new measurements from previous records, choose another `OUTPUT_FILE` before running.
 
-<a name="data-settings"></a>
+<div id="data-settings"></div>
 
 <a name="-데이터-구성"></a>
 
