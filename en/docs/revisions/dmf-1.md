@@ -10,7 +10,7 @@
 
 The DMF exercise checks whether saved sensor code and CSV records match the recorded version and audit history.
 
-[Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-1) · [Previous material](step-2.md#user-content-reading-level-1)
+[Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-1) · [Previous · Final sensor revision](step-2.md#user-content-reading-level-1)
 
 <div id="reading-level-2"></div>
 
@@ -18,7 +18,7 @@ The DMF exercise checks whether saved sensor code and CSV records match the reco
 
 Version v1 records three original files and processing rules. Version v2 adds analysis of the preserved CSV from the same input files.
 
-[Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-2) · [Previous material](step-2.md#user-content-reading-level-2)
+[Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-2) · [Previous · Final sensor revision](step-2.md#user-content-reading-level-2)
 
 <div id="reading-level-3"></div>
 
@@ -26,7 +26,7 @@ Version v1 records three original files and processing rules. Version v2 adds an
 
 The saved analysis includes 692,182 rows and reports 295 blanks in each of the five AM fields. Blanks are preserved as missing observations.
 
-[Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-3) · [Previous material](step-2.md#user-content-reading-level-3)
+[Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-3) · [Previous · Final sensor revision](step-2.md#user-content-reading-level-3)
 
 <div id="reading-level-4"></div>
 
@@ -34,7 +34,7 @@ The saved analysis includes 692,182 rows and reports 295 blanks in each of the f
 
 The record contains 47,462 intervals longer than one second between adjacent valid rows. PC reception timestamps have no recorded time zone.
 
-[Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-4) · [Previous material](step-2.md#user-content-reading-level-4)
+[Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-4) · [Previous · Final sensor revision](step-2.md#user-content-reading-level-4)
 
 <div id="reading-level-5"></div>
 
@@ -42,4 +42,4 @@ The record contains 47,462 intervals longer than one second between adjacent val
 
 The checks cover file integrity and documented data-handling conditions. They provide no new readings or calibration result. The printed PDF is a report copy rather than a sealed document in the DMF record.
 
-[Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-5) · [Previous material](step-2.md#user-content-reading-level-5)
+[Same level in Korean](../../../docs/revisions/dmf-1.md#user-content-reading-level-5) · [Previous · Final sensor revision](step-2.md#user-content-reading-level-5)

@@ -10,7 +10,7 @@
 
 The later sketch adds AM1008W-K readings to the DHT values. The local screen cycles through readings and the RGB indicator uses the highest warning grade among successful reads.
 
-[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-1) · [Previous material](step-1.md#user-content-reading-level-1) · [Next material](dmf-1.md#user-content-reading-level-1)
+[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-1) · [Previous · Revision 1 temperature and humidity logging](step-1.md#user-content-reading-level-1) · [Next · DMF log integrity audit](dmf-1.md#user-content-reading-level-1)
 
 <div id="reading-level-2"></div>
 
@@ -18,7 +18,7 @@ The later sketch adds AM1008W-K readings to the DHT values. The local screen cyc
 
 The seven fields are the two DHT readings, two AM temperature/humidity readings, CO₂ in ppm, the sensor’s VOC level and PM2.5 in µg/m³. Temperature and humidity use the conversions defined in the sketch.
 
-[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-2) · [Previous material](step-1.md#user-content-reading-level-2) · [Next material](dmf-1.md#user-content-reading-level-2)
+[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-2) · [Previous · Revision 1 temperature and humidity logging](step-1.md#user-content-reading-level-2) · [Next · DMF log integrity audit](dmf-1.md#user-content-reading-level-2)
 
 <div id="reading-level-3"></div>
 
@@ -26,7 +26,7 @@ The seven fields are the two DHT readings, two AM temperature/humidity readings,
 
 The default logger uses COM4 at 9600 baud and adds a PC timestamp as the eighth CSV column. Partial blanks are retained and all-empty rows are discarded.
 
-[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-3) · [Previous material](step-1.md#user-content-reading-level-3) · [Next material](dmf-1.md#user-content-reading-level-3)
+[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-3) · [Previous · Revision 1 temperature and humidity logging](step-1.md#user-content-reading-level-3) · [Next · DMF log integrity audit](dmf-1.md#user-content-reading-level-3)
 
 <div id="reading-level-4"></div>
 
@@ -34,7 +34,7 @@ The default logger uses COM4 at 9600 baud and adds a PC timestamp as the eighth 
 
 At I²C address 0x28, the sketch checks the 25-byte response length, header 0x16 and XOR checksum. If both sensors fail, the indicator turns off.
 
-[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-4) · [Previous material](step-1.md#user-content-reading-level-4) · [Next material](dmf-1.md#user-content-reading-level-4)
+[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-4) · [Previous · Revision 1 temperature and humidity logging](step-1.md#user-content-reading-level-4) · [Next · DMF log integrity audit](dmf-1.md#user-content-reading-level-4)
 
 <div id="reading-level-5"></div>
 
@@ -42,4 +42,4 @@ At I²C address 0x28, the sketch checks the 25-byte response length, header 0x16
 
 The PC logger checks whether each nonblank field can be parsed by Python float. Its format check also accepts nan and inf, and does not establish finite values, sensor calibration or safe exposure.
 
-[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-5) · [Previous material](step-1.md#user-content-reading-level-5) · [Next material](dmf-1.md#user-content-reading-level-5)
+[Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-5) · [Previous · Revision 1 temperature and humidity logging](step-1.md#user-content-reading-level-5) · [Next · DMF log integrity audit](dmf-1.md#user-content-reading-level-5)
