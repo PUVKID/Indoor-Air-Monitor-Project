@@ -779,7 +779,7 @@ PC 기록기는 비어 있지 않은 값에 Python의 float 변환을 시도합�
 
 DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 순환합니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a name="-핵심-기능과-보존-범위"></a>
 
@@ -811,7 +811,7 @@ DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 
 | **처리** | Arduino 센싱 → LCD·RGB LED → 9600 baud 시리얼 → Python 기록 |
 | **출력** | air_log.csv: PC 시각과 7개 센서 값, 총 8열 |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a name="️-화면과-사용-흐름"></a>
 
@@ -824,7 +824,7 @@ DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 
 3. 수집기의 PORT를 실제 장치로 지정하고 OUTPUT_FILE을 새 기록 이름으로 정합니다.
 4. Python 수집기를 실행해 헤더·열 수·시각·센서값을 확인합니다.
 
-<a name="structure"></a>
+<div id="structure"></div>
 
 <a name="-실제-자료-구성"></a>
 
@@ -847,7 +847,7 @@ DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 
 | **[CSV 파이썬 코드/pc_csv_logger.py](../../%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85/CSV%20%ED%8C%8C%EC%9D%B4%EC%8D%AC%20%EC%BD%94%EB%93%9C/pc_csv_logger.py)** | 정의: `is_number_or_blank`, `parse_line`, `main` |
 | **[아두이노 코드/dht_am1008w_lcd_csv/dht_am1008w_lcd_csv.ino](../../%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85/%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8%20%EC%BD%94%EB%93%9C/dht_am1008w_lcd_csv/dht_am1008w_lcd_csv.ino)** | 소스 본문과 설정을 함께 읽는 구성요소 |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a name="-설치-환경과-실행사용법"></a>
 
@@ -983,7 +983,7 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 
 </details>
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a name="-처리-결과와-출력-읽기"></a>
 
@@ -1003,7 +1003,7 @@ Ctrl +C 때 안내를 남기고 finally에서 포트를 닫습니다.
 | **LCD 표시 오류** | 주소·배선·대비·라이브러리 init/backlight 지원을 확인합니다. |
 | **측정 누락** | 센서 배선·종류와 수집기의 행 형식 조건을 확인합니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a name="-직전-자료와-전체-비교"></a>
 

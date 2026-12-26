@@ -394,7 +394,7 @@ DHT11의 온도와 습도를 기록하는 초기 구성입니다.
 
 DHT11 온도·습도를 LCD와 RGB LED로 표시하고 두 값의 CSV를 전송합니다.
 
-<a name="features"></a>
+<div id="features"></div>
 
 <a name="-핵심-기능과-보존-범위"></a>
 
@@ -422,7 +422,7 @@ DHT11 온도·습도를 LCD와 RGB LED로 표시하고 두 값의 CSV를 전송�
 | **처리** | Arduino 센싱 → LCD·RGB LED → 9600 baud 시리얼 → Python 기록 |
 | **출력** | dht_log.csv: timestamp·temperature_C·humidity_% |
 
-<a name="usage"></a>
+<div id="usage"></div>
 
 <a name="️-화면과-사용-흐름"></a>
 
@@ -435,7 +435,7 @@ DHT11 온도·습도를 LCD와 RGB LED로 표시하고 두 값의 CSV를 전송�
 3. 수집기의 PORT를 실제 장치로 지정하고 OUTPUT_FILE을 새 기록 이름으로 정합니다.
 4. Python 수집기를 실행해 헤더·열 수·시각·센서값을 확인합니다.
 
-<a name="structure"></a>
+<div id="structure"></div>
 
 <a name="-실제-자료-구성"></a>
 
@@ -457,7 +457,7 @@ DHT11 온도·습도를 LCD와 RGB LED로 표시하고 두 값의 CSV를 전송�
 | **[pc_csv_logger.py](../../%EC%BD%94%EB%93%9C/1%EC%B0%A8/pc_csv_logger.py)** | 소스 본문과 설정을 함께 읽는 구성요소 |
 | **[dht_lcd_rgb_csv/dht_lcd_rgb_csv.ino](../../%EC%BD%94%EB%93%9C/1%EC%B0%A8/dht_lcd_rgb_csv/dht_lcd_rgb_csv.ino)** | 소스 본문과 설정을 함께 읽는 구성요소 |
 
-<a name="setup"></a>
+<div id="setup"></div>
 
 <a name="-설치-환경과-실행사용법"></a>
 
@@ -494,7 +494,7 @@ Arduino 스케치를 보드에 업로드하고 시리얼 출력을 9600 baud로 
 
 </details>
 
-<a name="results"></a>
+<div id="results"></div>
 
 <a name="-처리-결과와-출력-읽기"></a>
 
@@ -514,7 +514,7 @@ Arduino 스케치를 보드에 업로드하고 시리얼 출력을 9600 baud로 
 | **LCD 표시 오류** | 주소·배선·대비·라이브러리 init/backlight 지원을 확인합니다. |
 | **측정 누락** | 센서 배선·종류와 수집기의 행 형식 조건을 확인합니다. |
 
-<a name="changes"></a>
+<div id="changes"></div>
 
 <a name="-직전-자료와-전체-비교"></a>
 
