@@ -32,8 +32,6 @@ An Arduino-based indoor air-quality measurement and PC logging project.
 | **[Level 3 · Practitioner](docs/levels/level3.md)**<br>[한국어](../docs/읽기안내/레벨3.md) | Close the serial monitor, set the port and baud rate, and start a fresh CSV log. |
 | **[Level 4 · Advanced](docs/levels/level4.md)**<br>[한국어](../docs/읽기안내/레벨4.md) | Trace sensor response and PC field checks, and distinguish missing values from measured zeros. |
 | **[Level 5 · Expert](docs/levels/level5.md)**<br>[한국어](../docs/읽기안내/레벨5.md) | Review missing readings and gaps between PC reception timestamps in the archived DMF log. |
-
-Every guide covers the same project and all revisions. The existing detailed content is preserved below.
 <!-- project-levels:end -->
 
 **Technical field:** Embedded systems and IoT › Sensor communication › I²C, UART, display, and CSV
