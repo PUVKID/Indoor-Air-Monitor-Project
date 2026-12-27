@@ -184,6 +184,11 @@ See each participant's repository for other parts of the collaborative project.
 | **Logging** | Append serial data arriving approximately every 1 second to CSV |
 | **Error handling** | Send failed sensor fields as blanks; do not save rows where every value is blank |
 
+![Flow diagram · DHT11 temperature/humidity → Arduino → AM1008W-K air quality → 16×2 LCD → RGB LED → Python logger → air_log.csv](../docs/images/portfolio-flow/389f33c737024a9c.png)
+
+<details>
+<summary>Mermaid source</summary>
+
 ```mermaid
 flowchart LR
     A[DHT11 temperature/humidity] --> C[Arduino]
@@ -193,6 +198,8 @@ flowchart LR
     C -->|USB · 9600 baud| F[Python logger]
     F --> G[air_log.csv]
 ```
+
+</details>
 
 <a name="repository-structure"></a>
 

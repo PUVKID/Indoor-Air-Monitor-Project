@@ -81,6 +81,11 @@ PC에서는 Python 프로그램이 시 리얼 데이터를 받아 수신 시각�
 | **데이터 기록** | 약 1초 간격의 시 리얼 데이터를 CSV에 누적 저장 |
 | **오류 처리** | 실패한 센서 항목은 빈칸으로 전송, 모든 값이 빈 행은 저장 제외 |
 
+![흐름도 · DHT11 온습도 → Arduino → AM1008W-K 공기질 → 16×2 LCD → RGB LED → Python 수집기 → air_log.csv](../../docs/images/portfolio-flow/684ff0b1659316bf.png)
+
+<details>
+<summary>Mermaid 원문</summary>
+
 ```mermaid
 flowchart LR
     A[DHT11 온습도] --> C[Arduino]
@@ -90,6 +95,8 @@ flowchart LR
     C -->|USB · 9600 baud| F[Python 수집기]
     F --> G[air_log.csv]
 ```
+
+</details>
 
 <a name="-저장소-구성"></a>
 
