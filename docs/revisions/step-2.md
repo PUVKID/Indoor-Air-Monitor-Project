@@ -38,7 +38,7 @@ DHT와 AM1008W-K를 함께 읽고 LCD의 DHT·AM 온습도·공기질 화면을 
 
 ## 레벨 1 · 입문
 
-[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-1) · [이전 · 1차 온습도 기록](step-1.md#user-content-reading-level-1) · [다음 · DMF 기록 무결성 검증](dmf-1.md#user-content-reading-level-1)
+[같은 수준 영어로 읽기](../../en/docs/revisions/step-2.md#user-content-reading-level-1) · [이전 · 1차 온습도 기록](step-1.md#user-content-reading-level-1) · [다음 · DMF 기록 무결성 검증](dmf-1.md#user-content-reading-level-1)
 
 ### LEVEL 1 · 이 자료가 하는 일과 달라진 점
 
@@ -224,7 +224,7 @@ PC의 `parse_line`은 쉼표로 나눈 일곱 칸을 검사합니다. 빈칸이 
 
 ## 레벨 2 · 초급
 
-[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-2) · [이전 · 1차 온습도 기록](step-1.md#user-content-reading-level-2) · [다음 · DMF 기록 무결성 검증](dmf-1.md#user-content-reading-level-2)
+[같은 수준 영어로 읽기](../../en/docs/revisions/step-2.md#user-content-reading-level-2) · [이전 · 1차 온습도 기록](step-1.md#user-content-reading-level-2) · [다음 · DMF 기록 무결성 검증](dmf-1.md#user-content-reading-level-2)
 
 ### LEVEL 2 · 목적과 구성의 연결
 
@@ -401,7 +401,7 @@ PC의 `parse_line`은 쉼표로 나눈 일곱 칸을 검사합니다. 빈칸이 
 
 ## 레벨 3 · 중급
 
-[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-3) · [이전 · 1차 온습도 기록](step-1.md#user-content-reading-level-3) · [다음 · DMF 기록 무결성 검증](dmf-1.md#user-content-reading-level-3)
+[같은 수준 영어로 읽기](../../en/docs/revisions/step-2.md#user-content-reading-level-3) · [이전 · 1차 온습도 기록](step-1.md#user-content-reading-level-3) · [다음 · DMF 기록 무결성 검증](dmf-1.md#user-content-reading-level-3)
 
 ### LEVEL 3 · 이 차수를 준비하는 범위
 
@@ -577,7 +577,7 @@ parse_line은 일곱 칸이 비어 있거나 Python `float()`로 읽히는지 �
 
 ## 레벨 4 · 고급
 
-[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-4) · [이전 · 1차 온습도 기록](step-1.md#user-content-reading-level-4) · [다음 · DMF 기록 무결성 검증](dmf-1.md#user-content-reading-level-4)
+[같은 수준 영어로 읽기](../../en/docs/revisions/step-2.md#user-content-reading-level-4) · [이전 · 1차 온습도 기록](step-1.md#user-content-reading-level-4) · [다음 · DMF 기록 무결성 검증](dmf-1.md#user-content-reading-level-4)
 
 ### LEVEL 4 · 설계 의도와 검토 경계
 
@@ -759,7 +759,7 @@ PC의 `parse_line`은 쉼표로 나눈 일곱 칸을 검사합니다. 빈칸이 
 
 빈칸이 아닌 값의 형식 검사에는 `nan`과 `inf`도 통과할 수 있습니다. 수신 중 해독할 수 없는 UTF-8 바이트는 형식 검사 전에 건너뜁니다. 이 검사로 센서값이 유한하거나 측정이 정확하다고 판단할 수는 없습니다.
 
-[English · same level](../../en/docs/revisions/step-2.md#user-content-reading-level-5) · [이전 · 1차 온습도 기록](step-1.md#user-content-reading-level-5) · [다음 · DMF 기록 무결성 검증](dmf-1.md#user-content-reading-level-5)
+[같은 수준 영어로 읽기](../../en/docs/revisions/step-2.md#user-content-reading-level-5) · [이전 · 1차 온습도 기록](step-1.md#user-content-reading-level-5) · [다음 · DMF 기록 무결성 검증](dmf-1.md#user-content-reading-level-5)
 
 기존의 전체 설명·표·코드·함수 참조·파일별 비교는 아래에 그대로 이어집니다. [자료 폴더](../../%EC%BD%94%EB%93%9C/%EC%B5%9C%EC%A2%85) · [직전 비교·자료 범위](step-2.patch) · [이 차수의 원래 전체 상세](#user-content-reading-level-5)
 <!-- reading-levels:end -->
