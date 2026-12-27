@@ -24,7 +24,7 @@ The seven fields are the two DHT readings, two AM temperature/humidity readings,
 
 ## LEVEL 3 · Practitioner
 
-The default logger uses COM4 at 9600 baud and adds a PC timestamp as the eighth CSV column. Partial blanks are retained and all-empty rows are discarded.
+The default logger opens COM4 at 9600 baud with a two-second read timeout. It waits two seconds, clears the input buffer, then appends seven sensor values after the PC reception timestamp. For a separate session, set OUTPUT_FILE to a new filename. The final sketch waits one second per loop and changes the LCD page every three loops. The timings describe code settings; use the saved reception timestamps to measure the actual logging interval. Partial blanks are retained and all-empty rows are discarded.
 
 [Same level in Korean](../../../docs/revisions/step-2.md#user-content-reading-level-3) · [Previous · Revision 1 temperature and humidity logging](step-1.md#user-content-reading-level-3) · [Next · DMF log integrity audit](dmf-1.md#user-content-reading-level-3)
 

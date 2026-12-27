@@ -10,7 +10,7 @@
 
 Close the serial monitor before starting the Python logger.
 
-Check the port, use 9600 baud and write a fresh CSV for a new session.
+Check the port and use 9600 baud. The final logger appends to air_log.csv. To start a separate session, set OUTPUT_FILE to a new filename before running the logger.
 
 [Full project guide](../../README.md) · [Korean level 3](../../../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md)
 
@@ -19,7 +19,7 @@ Check the port, use 9600 baud and write a fresh CSV for a new session.
 1. Choose the logger that matches the board sketch. The recorded defaults are COM3 for the first revision and COM4 for the final revision.
 2. Close any serial monitor using the port and check the actual port and 9600 baud setting.
 3. For the final revision, check that a line contains seven sensor fields. The logger preserves partly blank rows and discards all-empty rows.
-4. Save the session to its own CSV and check the PC reception timestamp and field order before comparing runs.
+4. Check the PC reception timestamp and field order before comparing runs. The final sketch waits one second at the end of each loop and switches LCD pages every three loops. Processing adds time, and the logger can skip a row, so CSV timestamps need not be one second apart.
 
 ## Materials at this reading level
 
