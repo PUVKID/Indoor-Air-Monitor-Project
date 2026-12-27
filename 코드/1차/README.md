@@ -14,7 +14,9 @@
 <!-- user-levels:end -->
 <a name="-1차-독립-안내"></a>
 
-## 1차 독립 안 내
+<a id="1차-독립-안-내"></a>
+
+## 1차 독립 안내
 
 [English reading guide](../../en/docs/revisions/step-1.md)
 
@@ -30,6 +32,8 @@
 
 <a name="-1차-독립-안내-1"></a>
 
-## 1차 독립 안 내
+<a id="1차-독립-안-내-1"></a>
+
+## 1차 읽기 자료
 
 [목적·기능·환경·사용법·결과·전체 비교 →](../../docs/revisions/step-1.md)
