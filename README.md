@@ -93,7 +93,7 @@ PC 시각은 센서 자체 시각이 아니며, 저장된 예시 CSV를 새 공�
 
 ## 차수와 자료 둘러보기
 
-[**전체 차수·파일별 변화 보기 →**](docs/REVISION_INDEX.md)
+[**전체 차수·파일별 변화 보기 →**](docs/REVISION_INDEX.md) · [English revision index](en/docs/REVISION_INDEX.md)
 
 | 차수·자료 | 자료 |
 | :---: | :--- |

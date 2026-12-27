@@ -99,7 +99,7 @@ This does not represent new sensor measurements or an official DMF release. Read
 
 ## Browse revisions and materials
 
-[**All revisions and file changes →** (Korean source)](../docs/REVISION_INDEX.md)
+[**All revisions and file changes →** (Korean source)](../docs/REVISION_INDEX.md) · [English revision index](docs/REVISION_INDEX.md)
 
 | Revision or material | Materials |
 | :--- | :--- |
